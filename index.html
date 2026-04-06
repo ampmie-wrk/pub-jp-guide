@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <link rel="canonical" href="https://ampmie-wrk.github.io/pub-jp-guide/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japan First Timer Guide - คู่มือเที่ยวญี่ปุ่นสำหรับมือใหม่</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .japan-red { color: #BC002D; }
+        .bg-japan-red { background-color: #BC002D; }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .step-content { display: none; }
+        .step-content.active { display: block; }
+        .progress-bar { transition: width 0.4s ease; }
+        
+        .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #BC002D;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+
+    <meta name="description" content="Japan First Timer Guide by ampmie152 - คู่มือเที่ยวญี่ปุ่นสำหรับมือใหม่ ครบทุกเรื่องที่ต้องรู้ พร้อมระบบสร้าง Prompt ให้ AI ออกแบบทริป">
+    <meta name="keywords" content="Japan, Travel, Guide, First Timer, AI, Trip Planning, Japan Travel Guide, เที่ยวญี่ปุ่น, คู่มือเที่ยวญี่ปุ่น, มือใหม่เที่ยวญี่ปุ่น, วางแผนทริปญี่ปุ่น, AI ออกแบบทริป, สร้าง Prompt ท่องเที่ยว, ทริปญี่ปุ่นในฝัน, แนะนำสถานที่ท่องเที่ยวญี่ปุ่น, เที่ยวโตเกียว, เที่ยวโอซาก้า, เที่ยวฟุกุโอกะ, เที่ยวซัปโปโร, เที่ยวนาโงย่า, เที่ยวโอกินาวา">
+    <meta name="author" content="ampmie152">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ampmie-wrk.github.io/pub-jp-guide/">
+    <meta property="og:title" content="Japan First Timer Guide by ampmie152 - คู่มือเที่ยวญี่ปุ่นสำหรับมือใหม่">
+    <meta property="og:description" content="ครบทุกเรื่องที่ต้องรู้ พร้อมระบบสร้าง Prompt ให้ AI ออกแบบทริป">
+    <meta property="og:image" content="https://ampmie-wrk.github.io/pub-jp-guide/screenshot.png">
+    <meta property="twitter:card" content="summary_large_image">
+
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#BC002D"/></svg>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-bold tracking-wider leading-none mt-1">JAPAN GUIDE</span>
+                        <span class="text-xs text-gray-500 font-medium">by ampmie152</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#planner" class="text-red-600 font-bold hover:text-red-700 transition">ออกแบบทริปด้วย AI</a>
+                    <a href="#guide-container" class="hover:text-red-600 transition">คู่มือท่องเที่ยว</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-[40vh] flex items-center justify-center overflow-hidden bg-slate-900">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=2070" alt="" class="absolute inset-0 w-full h-full object-cover opacity-60">
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4">คู่มือเที่ยวญี่ปุ่นฉบับมือใหม่ 2026</h1>
+            <p class="text-lg font-light">ครบทุกเรื่องที่ต้องรู้ พร้อมระบบสร้าง Prompt ให้ AI ออกแบบทริป</p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        
+        <!-- ESSENTIAL SERVICES (Always Visible) -->
+        <section class="mb-12">
+            <h3 class="text-xl font-bold mb-6 text-gray-800 flex items-center">
+                <span class="mr-2">📦</span> บริการเตรียมตัวก่อนเดินทาง
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <a href="https://www.trip.com/t/ybrwi0xpBU2" target="_blank" class="flex items-center space-x-4 p-4 bg-white rounded-2xl border border-gray-100 hover:shadow-md hover:bg-red-50 transition group">
+                    <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1730386303273-9e50602e221c?auto=format&fit=crop&q=80&w=200" alt="" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-gray-800">JR Pass</h5>
+                        <p class="text-xs text-gray-500">เดินทางทั่วญี่ปุ่นไม่จำกัดเที่ยว</p>
+                    </div>
+                </a>
+                <a href="https://prakun.com/travel-insurance/?agt_id=18120" target="_blank" class="flex items-center space-x-4 p-4 bg-white rounded-2xl border border-gray-100 hover:shadow-md hover:bg-green-50 transition group">
+                    <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1655722724849-8e81eafc8526?auto=format&fit=crop&q=80&w=200" alt="" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-gray-800">ประกันเดินทาง</h5>
+                        <p class="text-xs text-gray-500">คุ้มครองทันที ครอบคลุมทั่วญี่ปุ่น</p>
+                    </div>
+                </a>
+                <a href="https://www.trip.com/t/mQXsVLEk6U2" target="_blank" class="flex items-center space-x-4 p-4 bg-white rounded-2xl border border-gray-100 hover:shadow-md hover:bg-orange-50 transition group">
+                    <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=200" alt="" class="w-full h-full object-cover group-hover:scale-110 transition">
+                    </div>
+                    <div>
+                        <h5 class="text-sm font-bold text-gray-800">eSIM ราคาถูกสุด</h5>
+                        <p class="text-xs text-gray-500">เน็ตแรง ไม่สะดุด ไม่ต้องเปลี่ยนซิม</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 1. TRIP PLANNER SECTION -->
+        <section id="planner" class="mb-16 scroll-mt-24">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100">
+                <div class="bg-japan-red p-6 text-white text-center">
+                    <h2 class="text-2xl font-bold">Trip Planning Helper AI 🇯🇵</h2>
+                    <p class="text-sm opacity-90 font-light">ตอบคำถาม 6 ข้อ เพื่อสร้าง Prompt สำหรับออกแบบทริปในฝันให้คุณ</p>
+                    <div class="mt-4 w-full bg-red-900/30 h-2 rounded-full overflow-hidden">
+                        <div id="progress" class="progress-bar bg-white h-full" style="width: 14%;"></div>
+                    </div>
+                </div>
+                
+                <div class="p-6 md:p-10">
+                    <!-- Step 1: Destination -->
+                    <div id="step-1" class="step-content active text-center">
+                        <h3 class="text-xl font-bold mb-6">1. ปลายทางที่อยากไป?</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                            <button onclick="selectCity('โตเกียว')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">🗼</span><span class="font-bold">โตเกียว (และปริมณฑล)</span>
+                            </button>
+                            <button onclick="selectCity('โอซาก้า')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">🏯</span><span class="font-bold">โอซาก้า (และคันไซ)</span>
+                            </button>
+                            <button onclick="selectCity('ฟุกุโอกะ')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">🍜</span><span class="font-bold">ฟุกุโอกะ (และคิวชู)</span>
+                            </button>
+                            <button onclick="selectCity('ซัปโปโร')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">❄️</span><span class="font-bold">ซัปโปโร (ฮอกไกโด)</span>
+                            </button>
+                            <button onclick="selectCity('นาโงย่า')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">🦐</span><span class="font-bold">นาโงย่า (และชูบุ)</span>
+                            </button>
+                            <button onclick="selectCity('โอกินาวา')" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition">
+                                <span class="text-3xl block mb-2">🏝️</span><span class="font-bold">โอกินาวา</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Specific Destinations -->
+                    <div id="step-2" class="step-content text-center">
+                        <h3 class="text-xl font-bold mb-2">2. สถานที่ท่องเที่ยวที่สนใจ?</h3>
+                        <p class="text-sm text-gray-500 mb-6">(อิงจากเมืองที่คุณเลือก สามารถเลือกได้หลายข้อ)</p>
+                        
+                        <div id="destination-buttons" class="grid grid-cols-2 md:grid-cols-3 gap-3 mb-6">
+                            <!-- Buttons injected via JS based on selected city -->
+                        </div>
+                        
+                        <div class="mb-8 max-w-2xl mx-auto">
+                            <label class="block text-sm font-bold text-gray-700 text-left mb-2">สถานที่อื่นๆ ที่อยากไปเพิ่มเติม:</label>
+                            <input type="text" id="custom-dest-input" placeholder="พิมพ์ชื่อสถานที่เพิ่มเติม (คั่นด้วยเครื่องหมายจุลภาค , )" class="w-full p-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-red-500 text-sm">
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                            <button onclick="confirmDestinations()" class="bg-japan-red text-white px-12 py-3 rounded-full font-bold hover:bg-red-800 transition shadow-lg mb-4">ยืนยันสถานที่</button>
+                            <button onclick="showStep(1)" class="text-gray-400 hover:underline text-sm">ย้อนกลับ</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Duration -->
+                    <div id="step-3" class="step-content text-center">
+                        <h3 class="text-xl font-bold mb-6">3. ไปเที่ยวทั้งหมดกี่วัน?</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                            <button onclick="saveStepData('days', '4', 4)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition font-bold">4 วัน 3 คืน</button>
+                            <button onclick="saveStepData('days', '5', 4)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition font-bold">5 วัน 4 คืน</button>
+                            <button onclick="saveStepData('days', '6', 4)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition font-bold">6 วัน 5 คืน</button>
+                            <button onclick="saveStepData('days', '7', 4)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition font-bold">7 วันขึ้นไป</button>
+                        </div>
+                        <button onclick="showStep(2)" class="mt-6 text-gray-400 hover:underline text-sm">ย้อนกลับ</button>
+                    </div>
+
+                    <!-- Step 4: Month -->
+                    <div id="step-4" class="step-content text-center">
+                        <h3 class="text-xl font-bold mb-6">4. จะไปช่วงเดือนไหน?</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                            <button onclick="saveStepData('month', 'มีนาคม-พฤษภาคม', 5)" class="p-3 border rounded-xl hover:bg-pink-50 transition text-sm">🌸 ใบไม้ผลิ</button>
+                            <button onclick="saveStepData('month', 'มิถุนายน-สิงหาคม', 5)" class="p-3 border rounded-xl hover:bg-green-50 transition text-sm">🌻 ฤดูร้อน</button>
+                            <button onclick="saveStepData('month', 'กันยายน-พฤศจิกายน', 5)" class="p-3 border rounded-xl hover:bg-orange-50 transition text-sm">🍁 ใบไม้เปลี่ยนสี</button>
+                            <button onclick="saveStepData('month', 'ธันวาคม-กุมภาพันธ์', 5)" class="p-3 border rounded-xl hover:bg-blue-50 transition text-sm">❄️ ฤดูหนาว</button>
+                        </div>
+                        <button onclick="showStep(3)" class="mt-6 text-gray-400 hover:underline text-sm">ย้อนกลับ</button>
+                    </div>
+
+                    <!-- Step 5: Budget -->
+                    <div id="step-5" class="step-content text-center">
+                        <h3 class="text-xl font-bold mb-6">5. งบประมาณที่ตั้งไว้?</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <button onclick="saveStepData('budget', 'ประหยัด (Economy)', 6)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-left">
+                                <span class="font-bold block text-lg"> Economy</span>
+                                <span class="text-xs text-gray-500">เน้นประหยัด คุ้มค่าที่สุด</span>
+                            </button>
+                            <button onclick="saveStepData('budget', 'มาตรฐาน (Standard)', 6)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-left">
+                                <span class="font-bold block text-lg"> Standard</span>
+                                <span class="text-xs text-gray-500">ความสบายในราคามิตรภาพ</span>
+                            </button>
+                            <button onclick="saveStepData('budget', 'หรูหรา (Luxury)', 6)" class="p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-left">
+                                <span class="font-bold block text-lg"> Luxury</span>
+                                <span class="text-xs text-gray-500">ที่สุดของความประทับใจ</span>
+                            </button>
+                        </div>
+                        <button onclick="showStep(4)" class="mt-6 text-gray-400 hover:underline text-sm">ย้อนกลับ</button>
+                    </div>
+
+                    <!-- Step 6: Style (Multi-select) -->
+                    <div id="step-6" class="step-content text-center">
+                        <h3 class="text-xl font-bold mb-2">6. สไตล์การท่องเที่ยว?</h3>
+                        <p class="text-sm text-gray-500 mb-6">(เลือกได้มากกว่า 1 ข้อ)</p>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                            <button type="button" onclick="toggleStyle(this, 'สายกิน & ช้อปปิ้ง')" class="style-btn p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-center cursor-pointer">
+                                <span class="text-2xl block mb-1">🛍️</span><span class="text-sm font-bold">กิน & ช้อป</span>
+                            </button>
+                            <button type="button" onclick="toggleStyle(this, 'สายวัฒนธรรม & วัด')" class="style-btn p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-center cursor-pointer">
+                                <span class="text-2xl block mb-1">⛩️</span><span class="text-sm font-bold">วัด & วัฒนธรรม</span>
+                            </button>
+                            <button type="button" onclick="toggleStyle(this, 'สายธรรมชาติ & ถ่ายรูป')" class="style-btn p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-center cursor-pointer">
+                                <span class="text-2xl block mb-1">🏔️</span><span class="text-sm font-bold">ธรรมชาติ</span>
+                            </button>
+                            <button type="button" onclick="toggleStyle(this, 'สายสวนสนุก & กิจกรรม')" class="style-btn p-4 border-2 border-gray-100 rounded-2xl hover:border-red-500 hover:bg-red-50 transition text-center cursor-pointer">
+                                <span class="text-2xl block mb-1">🎢</span><span class="text-sm font-bold">สวนสนุก</span>
+                            </button>
+                        </div>
+                        
+                        <div class="flex flex-col items-center">
+                            <button onclick="finishPlanner()" class="bg-japan-red text-white px-12 py-3 rounded-full font-bold hover:bg-red-800 transition shadow-lg mb-4">ยืนยันการสร้าง Prompt</button>
+                            <button onclick="showStep(5)" class="text-gray-400 hover:underline text-sm">ย้อนกลับ</button>
+                        </div>
+                    </div>
+
+                    <!-- Result Section -->
+                    <div id="step-result" class="step-content">
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                            
+                            <!-- Left: Prompt Generator Panel -->
+                            <div class="lg:col-span-2">
+                                <div class="bg-white rounded-3xl p-6 md:p-8 border border-gray-200 shadow-sm">
+                                    <h3 class="text-2xl font-bold text-gray-800 mb-2">สรุปความต้องการของคุณ ✨</h3>
+                                    <p id="planner-summary" class="text-sm text-gray-600 mb-6 bg-gray-50 inline-block px-4 py-2 rounded-xl"></p>
+                                    
+                                    <div class="mb-6 relative">
+                                        <label class="block text-sm font-bold text-gray-800 mb-2">Prompt สำหรับนำไปใช้งานกับ AI:</label>
+                                        <textarea id="generated-prompt" rows="6" class="w-full p-4 pr-12 bg-gray-50 border border-gray-200 rounded-xl text-gray-700 text-sm focus:ring-2 focus:ring-red-500 focus:border-red-500 resize-none" readonly></textarea>
+                                        <button onclick="copyPrompt()" class="absolute right-2 top-[34px] p-2 bg-white border border-gray-200 shadow-sm hover:bg-gray-100 rounded-lg transition" title="คัดลอก Prompt">
+                                            📋
+                                        </button>
+                                        <p id="copy-status" class="text-green-600 text-xs font-bold mt-2 hidden transition-all">✅ คัดลอก Prompt เรียบร้อยแล้ว!</p>
+                                    </div>
+                                    
+                                    <div class="pt-6 border-t border-gray-100">
+                                        <h4 class="font-bold text-gray-800 mb-2 text-center text-lg">สร้างแผนท่องเที่ยวด้วย AI</h4>
+                                        <p class="text-xs text-gray-500 mb-4 text-center">(กดปุ่มเพื่อเปิดแท็บใหม่และเริ่มให้ AI ออกแบบทริปให้คุณอัตโนมัติ)</p>
+                                        <div class="flex flex-wrap justify-center gap-3">
+                                            <button onclick="openAI('chatgpt')" class="bg-[#10a37f] text-white px-5 py-2.5 rounded-full font-bold hover:bg-[#0d8a6b] transition flex items-center shadow-md text-sm">
+                                                <span class="mr-2">💬</span> ChatGPT
+                                            </button>
+                                            <button onclick="openAI('gemini')" class="bg-[#4285f4] text-white px-5 py-2.5 rounded-full font-bold hover:bg-[#3367d6] transition flex items-center shadow-md text-sm">
+                                                <span class="mr-2">✨</span> Gemini
+                                            </button>
+                                            <button onclick="openAI('claude')" class="bg-[#d97757] text-white px-5 py-2.5 rounded-full font-bold hover:bg-[#c26547] transition flex items-center shadow-md text-sm">
+                                                <span class="mr-2">🧠</span> Claude
+                                            </button>
+                                        </div>
+                                    </div>
+                                    
+                                    <button onclick="resetPlanner()" class="mt-8 text-gray-400 hover:text-red-600 transition underline text-xs block mx-auto">🔄 กลับไปแก้ไขข้อมูล</button>
+                                </div>
+                            </div>
+
+                            <!-- Right: Enhanced Booking Panel -->
+                            <div class="space-y-6">
+                                <h4 class="font-bold text-xl text-gray-800 flex items-center">
+                                    <span class="mr-2">🎟️</span> จองทริปราคาพิเศษ
+                                </h4>
+                                
+                                <a id="res-flight-link" href="#" target="_blank" class="block group bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition">
+                                    <div class="h-32 bg-gray-200 overflow-hidden relative">
+                                        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=600" alt="" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                                        <div class="absolute inset-0 bg-black opacity-10 group-hover:opacity-0 transition"></div>
+                                    </div>
+                                    <div class="p-4">
+                                        <span id="res-flight-text" class="font-bold text-blue-600 block mb-1">ตั๋วเครื่องบิน</span>
+                                        <p class="text-xs text-gray-500 leading-relaxed">ดีลบินตรงราคาพิเศษ พร้อมรับคะแนนสะสม</p>
+                                    </div>
+                                </a>
+
+                                <a id="res-hotel-link" href="#" target="_blank" class="block group bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-md transition">
+                                    <div class="h-32 bg-gray-200 overflow-hidden relative">
+                                        <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&q=80&w=600" alt="" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                                        <div class="absolute inset-0 bg-black opacity-10 group-hover:opacity-0 transition"></div>
+                                    </div>
+                                    <div class="p-4">
+                                        <span id="res-hotel-text" class="font-bold text-blue-600 block mb-1">ที่พักในญี่ปุ่น</span>
+                                        <p class="text-xs text-gray-500 leading-relaxed">เลือกที่พักทำเลดี ใกล้สถานีรถไฟ</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. DATA-DRIVEN GUIDE CONTAINER -->
+        <div id="guide-container" class="grid grid-cols-1 lg:grid-cols-4 gap-8 scroll-mt-24">
+            <!-- Sidebar Navigation -->
+            <aside class="lg:col-span-1">
+                <div class="sticky top-24 bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="font-bold text-lg mb-4 border-b pb-2">สารบัญคู่มือ (อัปเดต 2026)</h3>
+                    <ul id="sidebar-nav" class="space-y-1 text-sm">
+                        <!-- Navigation injected here -->
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Guide Content -->
+            <div id="guide-content-area" class="lg:col-span-3 space-y-16">
+                <!-- Content sections injected here -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-12 px-4 text-center mt-20">
+        <center><iframe border="0" src="https://th.trip.com/partners/ad/DB15166377?Allianceid=5622072&SID=131172840&trip_sub1=jp-guide-footer" style="width:468px;height:60px" frameborder="0" scrolling="no" style="border:none" id="DB15166377"></iframe></center>
+        <p class="text-sm opacity-50">&copy; 2026 Japan Travel Guide by ampmie152. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const plannerData = { city: '', destinations: '', days: '', month: '', budget: '', style: '' };
+        let selectedStyles = [];
+        let selectedDestinations = [];
+        
+        // Data for dynamic destinations based on selected city (Top 10 Attractions)
+        const destinationsData = {
+            'โตเกียว': ['teamLab Planets TOKYO', 'วัดเซนโซจิ', 'ห้าแยกชิบูย่า', 'พิพิธภัณฑ์กลางแจ้งฮาโกเน่', 'Warner Bros. Studio Tour', 'โตเกียวสกายทรี', 'คาวาโกเอะ', 'ศาลเจ้าเมจิ', 'สวนชินจูกุเกียวเอน', 'ทะเลสาบอาชิ'],
+            'โอซาก้า': ['สวนกวางนารา', 'ศาลเจ้าฟูชิมิอินาริ', 'Universal Studios Japan', 'พิพิธภัณฑ์ซามูไรและนินจา', 'วัดโทไดจิ', 'ย่านโดทงโบริ', 'วัดน้ำใส (Kiyomizu-dera)', 'ปราสาทโอซาก้า', 'วัดเอคันโด', 'พิพิธภัณฑ์สัตว์น้ำไคยูคัง'],
+            'ฟุกุโอกะ': ['ศาลเจ้าดาไซฟุ เท็นมังกู', 'บ่อนรกเบปปุ', 'หมู่บ้านยูฟุอิน', 'ปราสาทคุมาโมโตะ', 'หุบเขาทาคาจิโฮะ', 'teamLab Forest Fukuoka', 'ฟุกุโอกะทาวเวอร์', 'ภูเขาไฟอาโซะ', 'เฮาส์เทนบอส', 'ศาลเจ้ามิยาจิดาเกะ'],
+            'ซัปโปโร': ['สวนสัตว์อาซาฮิยามะ', 'เทศกาลหิมะซัปโปโร', 'โรงงานช็อกโกแลต Shiroi Koibito', 'คลองโอตารุ', 'จุดชมวิวเขาฮาโกดาเตะ', 'ทุ่งดอกไม้ฟุราโน่', 'นิเซโกะสกีรีสอร์ท', 'หุบเขานรกโนโบริเบทสึ', 'ป้อมดาวห้าแฉก', 'ทะเลสาบโทยะ'],
+            'นาโงย่า': ['ภูเขาไฟฟูจิ (Mt. Fuji)', 'หมู่บ้านชิราคาวาโกะ', 'ย่านเมืองเก่าทาคายาม่า', 'ปราสาทนาโงย่า', 'Toyota Commemorative Museum', 'Gotemba Premium Outlets', 'Oasis 21', 'ศาลเจ้าอัตสึตะ', 'ปราสาทฮามามัตสึ', 'ทะเลสาบฮามานะ'],
+            'โอกินาวา': ['พิพิธภัณฑ์สัตว์น้ำชูราอูมิ', 'ปราสาทชูริ', 'หาดโยนาฮะ มาเอฮามะ', 'อ่าวคาบิระ', 'Okinawa World', 'ถนนโคคุไซโดริ', 'แหลมมันซาโมะ', 'อเมริกันวิลเลจ', 'หมู่เกาะเคะรามะ', 'หมู่บ้านบิเซะฟุกุกิ']
+        };
+
+        const links = {
+            'โตเกียว': { flight: 'https://www.trip.com/t/oz6pU5wi6U2', hotel: 'https://www.trip.com/t/jGWFCSPj6U2' },
+            'โอซาก้า': { flight: 'https://www.trip.com/t/8IRkY43j6U2', hotel: 'https://www.trip.com/t/eOhcmGTj6U2' },
+            'ฟุกุโอกะ': { flight: 'https://www.trip.com/t/opOmF65j6U2', hotel: 'https://www.trip.com/t/EoZdQGVj6U2' },
+            'ซัปโปโร': { flight: 'https://www.trip.com/t/BjnS3WBj6U2', hotel: 'https://www.trip.com/t/zIwx4oXj6U2' },
+            'นาโงย่า': { flight: 'https://www.trip.com/t/MBy17GEj6U2', hotel: 'https://www.trip.com/t/qI9j0iZj6U2' },
+            'โอกินาวา': { flight: 'https://www.trip.com/t/fPXo9GHj6U2', hotel: 'https://www.trip.com/t/zHl8tkbj6U2' }
+        };
+
+        // --- GUIDE DATA (JSON Format for future extensibility) ---
+        const guideData = [
+            {
+                id: "planning",
+                title: "1. การวางแผน & งบประมาณ",
+                icon: `<svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>`,
+                bgColor: "bg-red-100",
+                fullContent: `
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-800 mb-4">งบประมาณรายวัน (ไม่รวมตั๋วเครื่องบิน)</h4>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-sm text-left border-collapse text-gray-600">
+                                    <thead class="bg-gray-50 border-b border-gray-200">
+                                        <tr>
+                                            <th class="py-3 px-4 font-bold">ระดับการท่องเที่ยว</th>
+                                            <th class="py-3 px-4 font-bold">งบประมาณรายวัน (เยน)</th>
+                                            <th class="py-3 px-4 font-bold">ลักษณะการบริการ</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="border-b border-gray-100">
+                                            <td class="py-3 px-4 font-semibold">ระดับประหยัด (Budget)</td>
+                                            <td class="py-3 px-4">¥10,000 - ¥15,000</td>
+                                            <td class="py-3 px-4">โฮสเทล/แคปซูล, อาหารสะดวกซื้อ, บัตรเดินทางรายวัน</td>
+                                        </tr>
+                                        <tr class="border-b border-gray-100">
+                                            <td class="py-3 px-4 font-semibold">ระดับปานกลาง (Mid-range)</td>
+                                            <td class="py-3 px-4">¥20,000 - ¥35,000</td>
+                                            <td class="py-3 px-4">โรงแรมธุรกิจ, ร้านอาหารทั่วไป, รถไฟความเร็วสูง</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3 px-4 font-semibold">ระดับหรูหรา (Luxury)</td>
+                                            <td class="py-3 px-4">¥50,000 ขึ้นไป</td>
+                                            <td class="py-3 px-4">เรียวกัง 5 ดาว, อาหารคอร์สพิเศษ, บริการรถเช่าส่วนตัว</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="bg-white p-6 rounded-xl border border-gray-100">
+                                <h5 class="font-bold text-gray-800 text-sm mb-2">กลยุทธ์การเลือกที่พัก</h5>
+                                <p class="text-xs text-gray-600 leading-relaxed">ควรจองล่วงหน้า 3-6 เดือน หากเลือกที่พักย่านรอบนอกที่รถไฟเข้าถึง (เช่น Ueno หรือ Ikebukuro) แทนที่จะเป็น Shibuya สามารถประหยัดได้ถึง 5,000 - 10,000 เยน/คืน</p>
+                            </div>
+                            <div class="bg-yellow-50 p-6 rounded-xl border border-yellow-200">
+                                <h5 class="font-bold text-yellow-800 text-sm mb-2">⚠️ ฤดูกาลและภาษีที่ต้องระวัง</h5>
+                                <ul class="text-xs text-gray-700 space-y-2">
+                                    <li>• <strong>Golden Week (29 เม.ย. - 6 พ.ค. 2026):</strong> หลีกเลี่ยงเด็ดขาด ค่าที่พักพุ่ง 3 เท่า</li>
+                                    <li>• <strong>หน้าหนาว (ม.ค. - ก.พ.):</strong> ราคาที่พักมักจะถูกลง 30-50%</li>
+                                    <li>• <strong>ภาษีเดินทางออก (Tourist Tax):</strong> ปรับเพิ่มเป็น ¥3,000 ต่อคน (รวมในค่าตั๋วแล้ว)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "การตั้งงบประมาณเที่ยวญี่ปุ่น 7 วันแบบมาตรฐาน ควรเตรียมค่าใช้จ่ายไว้ประมาณเท่าไหร่?", a: "งบประมาณมาตรฐานสำหรับการเดินทาง 7 วัน (รวมค่าตั๋วเครื่องบิน ที่พัก และค่าใช้จ่ายรายวัน) จะตกอยู่ประมาณ 35,000 - 55,000 บาท ขึ้นอยู่กับไลฟ์สไตล์" },
+                    { q: "การเตรียมเสื้อผ้าสำหรับการเดินทางในแต่ละฤดูกาล ควรจัดอย่างไร?", a: "ฤดูใบไม้ผลิ/ร่วง (10-22°C) เน้นเสื้อแขนยาวและแจ็คเก็ต, ฤดูร้อน (25-35°C) แต่งตัวบางเบาแบบไทย, ฤดูหนาว (-2 ถึง 10°C) ต้องเตรียมเสื้อโค้ทหนาและลองจอนกันหนาว" },
+                    { q: "การจองโรงแรมหรือที่พักล่วงหน้า ควรดำเนินการก่อนกำหนดการเดินทางนานเท่าไหร่จึงจะดีที่สุด?", a: "ควรวางแผนจองล่วงหน้าอย่างน้อย 3-6 เดือน โดยเฉพาะหากเดินทางในช่วงไฮซีซั่น เช่น ฤดูซากุระบานหรือฤดูใบไม้เปลี่ยนสี เนื่องจากที่พักทำเลดีจะถูกจองเต็มอย่างรวดเร็ว" },
+                    { q: "การเดินทางไปเที่ยวญี่ปุ่นในช่วงฤดูร้อน (เดือนกรกฎาคม-สิงหาคม) มีความน่าสนใจหรือข้อควรระวังใด?", a: "อากาศจะร้อนชื้นอบอ้าวมาก ผู้สูงอายุต้องระวังภาวะลมแดด (Heatstroke) แต่มีข้อดีคือเป็นช่วงที่มีงานเทศกาลฤดูร้อน การจัดแสดงพลุไฟ และผลไม้ตามฤดูกาลที่อร่อยที่สุด" },
+                    { q: "ควรจัดเตรียมร่มกันฝนหรือเสื้อกันฝนใส่กระเป๋าเดินทางจากประเทศไทยไปด้วยหรือไม่?", a: "ไม่จำเป็นต้องน่าร่มขนาดใหญ่ไป เนื่องจากสามารถหาซื้อร่มใสคุณภาพดีราคาถูกได้ตามร้านสะดวกซื้อทั่วไป แต่หากเดินทางในช่วงพายุไต้ฝุ่นควรพกเสื้อกันฝนแบบบางเผื่อไว้" },
+                    { q: "การจัดตารางท่องเที่ยวสำหรับครอบครัวที่มีเด็กเล็กและผู้สูงอายุร่วมเดินทางด้วย ควรค่านึงถึงสิ่งใด?", a: "ควรวางแผนการเดินทางแบบหลวมๆ (Slow Travel) หลีกเลี่ยงการเดินเท้าในระยะทางไกลเกินไป ใช้บริการแท็กซี่เพื่อเชื่อมต่อระยะสั้น และหลีกเลี่ยงการเดินทางในช่วงฤดูร้อนจัด" },
+                    { q: "ยุทธวิธีในการเข้าสู่โซน Super Nintendo World ใน Universal Studios Japan ต้องดำเนินการอย่างไร?", a: "ต้องแข่งขันกันกดรับสิทธิ์ Standby Pass ผ่านแอปพลิเคชันมือถือทันทีที่สแกนบัตรผ่านประตูสวนสนุก หรือลงทุนซื้อบัตร Express Pass ล่วงหน้าเพื่อการันตีสิทธิ์การเข้าโซน" },
+                    { q: "การซื้อบัตรเบ่ง หรือ Express Pass ของทาง USJ มีความจําเป็นต่อการท่องเที่ยวมากน้อยเพียงใด?", a: "มีความจําเป็นอย่างยิ่งหากเดินทางในช่วงวันหยุดสุดสัปดาห์หรือวันหยุดยาวของญี่ปุ่น เนื่องจากเครื่องเล่นยอดนิยมอาจใช้เวลาเข้าคิวรอคอยยาวนานกว่า 2-3 ชั่วโมง" },
+                    { q: "การเดินทางไปเที่ยว USJ ควรไปถึงและต่อคิวรอหน้าประตูทางเข้าก่อนเวลาเปิดทำการกี่ชั่วโมง?", a: "ข้อแนะนำที่ปฏิบัติกันคือควรไปถึงล่วงหน้าอย่างน้อย 1-2 ชั่วโมง หรือซื้อสิทธิ์ Early Entry เพื่อให้สามารถเข้าสู่พื้นที่สวนสนุกได้ก่อนบุคคลทั่วไป 15 นาที" },
+                    { q: "ระหว่าง Tokyo Disneyland และ Tokyo DisneySea ควรเลือกจัดตารางไปเที่ยวที่สวนสนุกแห่งใดดี?", a: "Disneyland เหมาะสำหรับกลุ่มครอบครัวและเด็กที่มีความชื่นชอบเครื่องเล่นคลาสสิก ส่วน DisneySea มีเพียงแห่งเดียวในโลก โดดเด่นด้านทัศนียภาพและเครื่องเล่นที่น่าตื่นเต้นกว่า" },
+                    { q: "แพ็กเกจสุดหรู Tokyo Disney Resort Vacation Package มีความคุ้มค่าและมอบสิทธิพิเศษอะไรบ้าง?", a: "เป็นการลงทุนที่ให้ความสบายสูงสุด ครอบคลุมห้องพัก บัตรเข้าชม สิทธิ์ช่องทางด่วน คูปองเครื่องดื่มฟรีไม่อั้น และกล่องป๊อปคอร์น เหมาะสำหรับผู้ที่ต้องการหลีกเลี่ยงความแออัด" },
+                    { q: "การจองเพื่อรับประทานอาหารในโซนเปิดใหม่ Fantasy Springs (DisneySea) มีขั้นตอนและข้อจํากัดอย่างไร?", a: "ในปัจจุบัน สิทธิ์ในการเข้าถึงร้านอาหารในโซนนี้ถูกจำกัดและสงวนไว้เฉพาะผู้เข้าพักที่โรงแรม Fantasy Springs Hotel หรือผู้ที่ซื้อผ่าน Vacation Package เท่านั้น" },
+                    { q: "การวางแผนท่องเที่ยวในเกาะคิวชู (Kyushu) มีไฮไลด์และสถานที่ท่องเที่ยวใดที่ห้ามพลาดบ้าง?", a: "โดดเด่นในเรื่องการเช่ารถขับชมทิวทัศน์ธรรมชาติ การแข่น้ำพุร้อนที่เมืองเบปปุและยุฟอิน การชิมอาหารท้องถิ่นในฟุกุโอกะ และการนั่งขบวนรถไฟท่องเที่ยวพิเศษ (Design Trains)" },
+                    { q: "การเดินทางเยือนย่านอาซากุสะ (Asakusa) ในโตเกียว มีสถานที่หรือกิจกรรมใดที่เป็นแลนด์มาร์กสำคัญ?", a: "การไหว้พระขอพรที่วัดเซนโซจิ การถ่ายรูปกับโคมแดงขนาดยักษ์คามินาริมง และการเดินชิมสตรีทฟู้ดขนมญี่ปุ่นดั้งเดิมตลอดแนวถนนช้อปปิ้งนากามิเสะ" },
+                    { q: "หากต้องการชมความงามของปรากฏการณ์ใบไม้เปลี่ยนสี ควรวางแผนการเดินทางในช่วงเดือนใด?", a: "ช่วงเวลาที่ภูมิทัศน์งดงามที่สุดคือช่วงปลายเดือนตุลาคมลากยาวไปจนถึงเดือนพฤศจิกายน ซึ่งอากาศเริ่มเย็นลงและเป็นช่วงเวลาที่สภาพแสงเหมาะแก่การถ่ายภาพมากที่สุด" },
+                    { q: "การจัดตารางเที่ยวปราสาทโอซาก้าและย่านโดทงโบริ (Dotonbori) สามารถรวบให้อยู่ในวันเดียวกันได้หรือไม่?", a: "สามารถทําได้อย่างกลมกลืน โดยแผนยอดนิยมคือการเดินชมสถาปัตยกรรมปราสาทโอซาก้าในช่วงบ่าย จากนั้นในช่วงเย็นจึงเดินทางไปย่านโดทงโบริเพื่อทานราเมนหรือทาโกะยากิ" }
+                ]
+            },
+            {
+                id: "entry",
+                title: "2. ขั้นตอนการเข้าประเทศ (VJW)",
+                icon: `<svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>`,
+                bgColor: "bg-blue-100",
+                fullContent: `
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-blue-800 mb-3">วีซ่าและการลงทะเบียน Visit Japan Web (VJW)</h4>
+                            <p class="text-sm text-gray-600 mb-4">ชาวไทยพำนักได้ 15 วันแบบฟรีวีซ่า (ต้องใช้ ePassport) หากอยู่เกินต้องขอวีซ่า Visitor (ค่าธรรมเนียม 670 บาท)</p>
+                            <div class="bg-blue-50 p-4 rounded-xl border border-blue-100">
+                                <h5 class="font-bold text-sm text-blue-800 mb-2">ตู้คีออสก์ใหม่ (Joint Kiosk 2026)</h5>
+                                <p class="text-xs text-gray-700 leading-relaxed">
+                                    ที่สนามบินนาริตะ, ฮาเนดะ และคันไซ นักท่องเที่ยวสามารถ <strong>สแกนพาสปอร์ตและ QR Code สีน้ำเงินเพียงครั้งเดียว</strong> ที่ตู้เพื่อผ่านทั้งขั้นตอนตรวจคนเข้าเมืองและศุลกากรพร้อมกัน ช่วยประหยัดเวลาได้ 20-30 นาที <br>
+                                    <span class="text-red-500 font-bold">*เงื่อนไข: ต้องลงทะเบียนล่วงหน้าผ่าน VJW อย่างน้อย 6 ชั่วโมงก่อนเครื่องลง</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="bg-red-50 p-6 rounded-2xl border border-red-200">
+                            <h4 class="font-bold text-red-800 mb-3">💊 ข้อห้ามสิ่งของและยา</h4>
+                            <ul class="text-sm text-gray-700 space-y-2 list-disc list-inside">
+                                <li><strong>ห้ามเด็ดขาด:</strong> ยาที่มีแอมเฟตามีน (เช่น Adderall) เข้าข่ายลักลอบยาเสพติด</li>
+                                <li><strong>ยาควบคุม:</strong> ยาแก้ปวดที่มี โคเดอีน (Codeine) ต้องขอใบรับรอง "Yakkan Shoumei" ก่อน</li>
+                                <li><strong>ของต้องห้าม:</strong> เนื้อสัตว์แปรรูปทุกชนิด (กุนเชียง, หมูยอ) และพืชพรรณบางประเภท</li>
+                            </ul>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "การลงทะเบียน Visit Japan Web มีขั้นตอนทําอย่างไร และจําเป็นต้องทําหรือไม่?", a: "เป็นขั้นตอนบังคับสำหรับการสร้าง QR Code เพื่อผ่านด่านตรวจคนเข้าเมืองและศุลกากร ช่วยลดระยะเวลาในการเข้าคิวที่สนามบิน" },
+                    { q: "เจ้าหน้าที่ ตม. ญี่ปุ่น มักจะถามค่าถามอะไรบ้าง และควรตอบอย่างไรให้ผ่านฉลุย?", a: "คำถามหลักคือ มากี่วัน, พักที่ไหน, มากับใคร, ทำอาชีพอะไร และพกเงินมาเท่าไหร่ ควรตอบด้วยความมั่นใจและเตรียมเอกสารยืนยันประกอบ" },
+                    { q: "เดินทางไปท่องเที่ยวญี่ปุ่นด้วยตัวเองเป็นเวลาไม่เกิน 15 วัน จําเป็นต้องขอวีซ่าหรือไม่?", a: "ผู้ถือหนังสือเดินทางไทยได้รับการยกเว้นวีซ่าท่องเที่ยวไม่เกิน 15 วัน หากมีแผนพำนักนานกว่านั้นหรือไปเพื่อวัตถุประสงค์อื่น ต้องดำเนินการขอวีซ่า" },
+                    { q: "พาสปอร์ต (หนังสือเดินทาง) ต้องมีอายุเหลืออย่างน้อยกี่เดือนจึงจะเดินทางได้?", a: "ตามมาตรฐานความปลอดภัยสากล หนังสือเดินทางควรมีอายุเหลือไม่น้อยกว่า 6 เดือนนับจากวันที่จะเดินทางกลับ เพื่อป้องกันการถูกปฏิเสธจากสายการบินและเจ้าหน้าที่" },
+                    { q: "ต้องเตรียมพิมพ์เอกสารอะไรบ้างเพื่อนำไปแสดงให้เจ้าหน้าที่ ดม. ตรวจสอบ?", a: "ควรพิมพ์ใบจองตั๋วเครื่องบินไป-กลับ, ใบยืนยันการจองโรงแรมที่ครอบคลุมทุกคืนของการพ่านัก และตารางแผนการเดินทางภาษาอังกฤษ" },
+                    { q: "บินจากประเทศที่สาม (เช่น เกาหลีใต้, ได้หวัน) เพื่อเข้าประเทศญี่ปุ่นโดยตรงได้หรือไม่?", a: "สามารถกระทำได้ตามกฎการบิน แต่ต้องเตรียมพร้อมในการอธิบายเส้นทางการเดินทาง และแสดงตั๋วเครื่องบินที่จะเดินทางออกจากญี่ปุ่นให้ชัดเจน" },
+                    { q: "ประกันการเดินทางต่างประเทศจําเป็นหรือไม่ และควรเลือกแผนความคุ้มครองอย่างไร?", a: "จําเป็นอย่างยิ่งเนื่องจากค่ารักษาพยาบาลในประเทศญี่ปุ่นมีราคาสูงมาก ควรเลือกแผนที่มีวงเงินคุ้มครองค่ารักษาพยาบาลและอุบัติเหตุอย่างน้อย 1-2 ล้านบาท" },
+                    { q: "การเพิ่มข้อมูลหรือลงทะเบียนสมาชิกในครอบครัวในระบบ Visit Japan Web ทําอย่างไร?", a: "สามารถกดเลือกเมนู \"Register new planned entry/return\" เพื่อเพิ่มข้อมูลผู้ติดตามที่เดินทางพร้อมกันได้ภายในบัญชีผู้ใช้งานเดียว" },
+                    { q: "ไปญี่ปุ่นครั้งแรก ทักษะภาษาอังกฤษไม่ดี จะมีปัญหาในการผ่าน ตม. หรือไม่?", a: "สามารถผ่านได้หากเตรียมเอกสารครบถ้วน แนะนำให้ใช้แอปพลิเคชันแปลภาษาหรือยื่นแผนการเดินทางและใบจองทีพักให้เจ้าหน้าที่ดูโดยตรง" },
+                    { q: "หากพักอาศัยอยู่ที่บ้านเพื่อนหรือญาติชาวญี่ปุ่น ต้องกรอกที่อยู่ในใบ ตม. อย่างไร?", a: "ต้องระบุชื่อเต็ม ที่อยู่โดยละเอียด และหมายเลขโทรศัพท์ของคนรู้จักในประเทศญี่ปุ่นให้ชัดเจนในระบบ Visit Japan Web" },
+                    { q: "ปัจจุบันยังต้องแสดงเอกสารรับรองการฉีดวัคซีนโควิด-19 หรือผลตรวจก่อนเข้าประเทศหรือไม่?", a: "รัฐบาลญี่ปุ่นได้ยกเลิกมาตรการตรวจสอบและข้อบังคับที่เกี่ยวข้องกับโควิด-19 สำหรับนักท่องเที่ยวที่เดินทางเข้าประเทศแล้ว" },
+                    { q: "ตั๋วเครื่องบินขาไปและขากลับจําเป็นต้องเป็นสายการบินเดียวกันหรือไม่?", a: "ไม่จำเป็น แด่สาระสำคัญคือต้องมีหลักฐานตั๋วเครื่องบินขาออกจากประเทศญี่ปุ่นที่ได้รับการยืนยันการชำระเงินแล้ว เพื่อแสดงว่าไม่มีเจตนาหลบหนีเข้าเมือง" },
+                    { q: "ด่านศุลกากรญี่ปุ่นมีข้อห้ามในการน่าสิ่งของประเภทใดเข้าประเทศอย่างเด็ดขาดบ้าง?", a: "ห้ามนำผลิตภัณฑ์จากเนื้อสัตว์ อาหารสด พืช ยาบางชนิดที่มีส่วนผสมของสารเสพติดต้องห้ามตามกฎหมายญี่ปุ่น และอาวุธทุกประเภท" },
+                    { q: "การนำยาประจำตัวไปใช้ระหว่างการเดินทางในญี่ปุ่น มีข้อจำกัดหรือต้องขออนุญาตหรือไม่?", a: "ควรพกใบรับรองแพทย์ฉบับภาษาอังกฤษที่ระบุชื่อตัวยาชัดเจน และต้องตรวจสอบรายชื่อส่วนผสมต้องห้ามล่วงหน้า เนื่องจากกฎหมายยาของญี่ปุ่นมีความเข้มงวดสูง" },
+                    { q: "หากมีการเปลี่ยนชื่อหรือนามสกุล ข้อมูลบนหน้าพาสปอร์ดและตั๋วเครื่องบินต้องตรงกันหรือไม่?", a: "ข้อมูลการสะกดตัวอักษรบนหน้าหนังสือเดินทางและตั๋วเครื่องบินต้องตรงกันทุกประการ หากไม่ตรงกันสายการบินมีสิทธิ์ปฏิเสธการให้เช็คอินขึ้นเครื่องได้" }
+                ]
+            },
+            {
+                id: "transport",
+                title: "3. ระบบขนส่งและสังคมไร้เงินสด",
+                icon: `<svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>`,
+                bgColor: "bg-green-100",
+                fullContent: `
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                            <h5 class="font-bold text-gray-800 mb-4">🚄 อัปเดตตั๋วรถไฟ (JR Pass) 2026</h5>
+                            <p class="text-xs text-gray-600 mb-4 leading-relaxed">บัตร JR Pass แบบทั่วประเทศราคาเพิ่มขึ้นมาก (7 วัน = ¥50,000 / 14 วัน = ¥80,000) หากเที่ยวแค่ "โตเกียว-โอซาก้า" ไปกลับจะไม่คุ้มค่า แนะนำให้ใช้บัตรรองแทน:</p>
+                            <ul class="text-xs text-gray-700 space-y-3 bg-gray-50 p-4 rounded-lg">
+                                <li><strong>New JR EAST PASS:</strong> รวมพื้นที่ Tohoku และ Nagano/Niigata (5 วัน ¥35,000)</li>
+                                <li><strong>Hokuriku Arch Pass:</strong> ขยายพื้นที่ครอบคลุม Matsumoto (7 วัน ¥35,000)</li>
+                                <li><strong>JR TOKYO Wide Pass:</strong> ใช้งาน 3 วัน (¥16,000)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                            <h5 class="font-bold text-gray-800 mb-4">📱 สังคมไร้เงินสดและ IC Card</h5>
+                            <ul class="text-sm text-gray-600 space-y-4 leading-relaxed">
+                                <li>
+                                    <span class="font-bold block text-green-700 mb-1">บัตร IC Card (Suica/Pasmo)</span>
+                                    ปัจจุบันสามารถซื้อได้ตามปกติแล้ว แต่แนะนำให้แอดบัตรเข้า <strong>Apple Wallet / Google Pay</strong> จะสะดวกที่สุด หากต้องการบัตรแข็ง ให้ใช้ <strong>Welcome Suica</strong> (ใช้ได้ 28 วัน คืนมัดจำไม่ได้) ส่วนบัตร Pasmo Passport ยกเลิกไปแล้ว
+                                </li>
+                                <li>
+                                    <span class="font-bold block text-green-700 mb-1">ระบบจ่ายเงิน PayPay</span>
+                                    มาตรฐานใหม่ของญี่ปุ่น รองรับการผูกระบบชำระเงินของนักท่องเที่ยวเอเชียผ่าน HIVEX ทำให้ใช้มือถือสแกนจ่ายได้แทบทุกที่
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "การซื้อบัตร JR Pass แบบเหมาจ่ายทั่วประเทศ ยังถือว่าคุ้มค่าอยู่หรือไม่หลังจากมีการปรับขึ้นราคา?", a: "ความคุ้มค่าลดลงอย่างมาก จะคุ้มทุนก็ต่อเมื่อผู้ถือบัตรมีการเดินทางด้วยรถไฟความเร็วสูง (Shinkansen) ข้ามภูมิภาคไป-กลับหลายรอบภายใน 7 วัน" },
+                    { q: "สถานีรถไฟขนาดใหญ่ (เช่น ชินจูกุ, โดเกียว) มีความซับซ้อนหาทางออกไม่เจอ ควรทําอย่างไร?", a: "ควรสังเกตและจดจำหมายเลขทางออก (Exit Number) เป็นหลัก แนะนำให้ใช้ Google Maps Street View เพื่อศึกษาเส้นทางและจุดสังเกตก่อนเดินทางจริง" },
+                    { q: "บัตรโดยสารแบบ IC Card (Suica, Pasmo, Icoca) มีความแตกต่างจากบัตร JR Pass อย่างไร?", a: "IC Card เป็นบัตรเดิมเงินที่คิดค่าโดยสารตามระยะทางจริง มีข้อดีคือใช้แตะจ่ายได้ครอบคลุมทั้งรถไฟเอกชน รถบัส และซื้อของในร้านสะดวกซื้อ เหมาะกับคนที่ไม่เน้นย้ายเมือง" },
+                    { q: "การตระเวนเที่ยวด้วยรถไฟใต้ดิน (Subway) ในเขดโดเกียว ควรซื้อตั๋วพาสแบบไหนจึงจะคุ้มที่สุด?", a: "บัตร Tokyo Subway Ticket แบบเหมาจ่าย 24, 48 หรือ 72 ชั่วโมง ถือเป็นตัวเลือกที่คุ้มค่าที่สุดสำหรับการเดินทางด้วยรถไฟใต้ดินทั้ง 13 สายในเขตโตเกียว" },
+                    { q: "วิธีการเดินทางจากสนามบินนานาชาตินาริตะ (Narita) เพื่อเข้าสู่ใจกลางเมืองโดเกียว วิธีไหนดีที่สุด?", a: "มีหลายทางเลือก ได้แก่ Keisei Skyliner (ทำเวลาได้เร็วที่สุด), Narita Express หรือ N'EX (เหมาะสำหรับผู้มี JR Pass) และ Limousine Bus (สะดวกไม่ต้องลากกระเป๋า)" },
+                    { q: "วิธีการเดินทางจากสนามบินคันไซ (KIX) เพื่อเข้าสู่ใจกลางเมืองโอซาก้า วิธีไหนเหมาะสมที่สุด?", a: "รถไฟ Nankai Rapist เหมาะสำหรับเข้าสู่ย่านนัมบะ (Namba) ส่วนรถไฟ JR Haruka เหมาะสำหรับการเดินทางเข้าสู่สถานีเทนโนจิ ชินโอซาก้า และเกียวโต" },
+                    { q: "ควรใช้แอปพลิเคชันใดในการตรวจสอบสายรถไฟและดารางรอบเวลาของระบบขนส่งในญี่ปุ่น?", a: "Google Maps เป็นเครื่องมือที่ครอบคลุมและแม่นยำที่สุดในปัจจุบัน ให้ข้อมูลทั้งเส้นทาง หมายเลขชานชาลา เวลาออกเดินทาง และราคาค่าโดยสาร" },
+                    { q: "การเดินทางด้วยรถไฟชินคันเซ็น จําเป็นต้องทำการจองตั๋วล่วงหน้าผ่านอินเทอร์เน็ตหรือไม่?", a: "ไม่จําเป็นต้องจองล่วงหน้าหากไม่ใช่ช่วงเทศกาลหยุดยาวของญี่ปุ่น (เช่น Golden Week หรือปีใหม่) สามารถไปซื้อตั๋วรอบถัดไปที่สถานีได้เลยเนื่องจากมีรถไฟออกถี่มาก" },
+                    { q: "การเดินทางข้ามภูมิภาคด้วยรถบัสข้ามคืน (Night Bus) มีข้อดีอย่างไรเมื่อเทียบกับชินคันเซ็น?", a: "เป็นทางเลือกที่ประหยัดต้นทุนที่สุด บริษัทอย่าง Willer Express มีเบาะที่นอนสบาย และช่วยประหยัดค่าใช้จ่ายในการจองโรงแรมไปได้ 1 คืนเต็ม" },
+                    { q: "สามารถนำกระเป๋าเดินทางขนาดใหญ่ลากขึ้นรถไฟชินคันเซ็นได้ตามปกติหรือไม่?", a: "หากกระเป๋ามีขนาดความกว้าง ยาว สูง รวมกันเกิน 160 เซนติเมตร จะต้องจองที่นั่งแบบพิเศษที่มีพื้นที่เก็บสัมภาระ (Oversized Baggage Area) ล่วงหน้าเท่านั้น" },
+                    { q: "บริการขนส่งสัมภาระ (Ta-Q-Bin / Yamato) เพื่อส่งกระเป๋าข้ามเมือง ใช้ระยะเวลาจัดส่งกี่วัน?", a: "โดยปกติจะใช้เวลาจัดส่ง 1-2 วัน ขึ้นอยู่กับระยะทาง บริการนี้ช่วยลดความเหนื่อยล้าในการแบกกระเป๋าผ่านสถานีรถไฟที่มีความแออัดและซับซ้อน" },
+                    { q: "หากนั่งรถไฟเลยสถานีปลายทาง หรือแตะบัตรออกผิดทางออก จะต้องเสียค่าใช้จ่ายเพิ่มเดิมหรือไม่?", a: "หากออกผิดแพลตฟอร์มแต่ยังไม่แดะบัตรออกจากประตูเกท (Fare Gate) สามารถนั่งย้อนกลับได้ แต่ถ้าแดะบัดรออกไปแล้วจะต้องรับผิดชอบค่าโดยสารตามนั้น" },
+                    { q: "ค่าใช้จ่ายในการใช้บริการรถแท็กซี่ในญี่ปุ่นแพงหรือไม่ และมีวิธีการเรียกใช้งานอย่างไร?", a: "ราคาเริ่มต้นค่อนข้างสูง (ประมาณ 500-600 เยน) และมิเดอร์ขึ้นเร็วมาก ควรเรียกผ่านแอปพลิเคชัน หรือเตรียมแผนที่ปลายทางบนมือถือให้พนักงานขับรถดู" },
+                    { q: "บัตร Icoca ที่ซื้อในภูมิภาคคันไซ (โอซาก้า) สามารถนำมาใช้แดะจ่ายรถไฟในเขตโดเกียวได้หรือไม่?", a: "สามารถใช้งานข้ามภูมิภาคได้อย่างสมบูรณ์แบบ บัตร IC Card หลักๆ ของญี่ปุ่นได้บูรณาการระบบฐานข้อมูลเข้าด้วยกันแล้วเพื่ออำนวยความสะดวกแก่นักเดินทาง" },
+                    { q: "หากต้องการเช่ารถขับเที่ยวเอง (เช่น ในฮอกไกโดหรือคิวชู) ต้องมีการเตรียมตัวอย่างไรบ้าง?", a: "ต้องดำาเนินการขอใบอนุญาตขับขี่สากล ศึกษาความหมายของป้ายจราจร และเช่าบัตร ETC Card สำหรับจ่ายค่าทางด่วนอัดโนมัติ ซึ่งเหมาะมากกับการเที่ยวธรรมชาตินอกเมือง" },
+                    { q: "แอปพลิเคชันในตำนานอย่าง Hyperdia ยังคงใช้งานได้ดีสำหรับการวางแผนรถไฟหรือไม่?", a: "ปัจจุบันได้รับความนิยมน้อยลง เนื่องจากมีการปรับเปลี่ยนระบบฐานข้อมูล ทำให้นักท่องเที่ยวหันมาพึ่งพา Google Maps ที่ตอบโจทย์การเดินทางแบบบูรณาการมากกว่า" },
+                    { q: "หากเที่ยวจนเพลินและพลาดรถไฟรอบสุดท้ายในเวลาเที่ยงคืน จะต้องแก้ไขสถานการณ์อย่างไร?", a: "หากพลาดรถไฟขบวนสุดท้าย ทางเลือกที่เหลือคือการใช้บริการรถแท็กซี่ซึ่งมีราคาสูงมาก หรืออาจต้องมองหาที่พักฉุกเฉินใกล้เคียงเพื่อรอรถไฟเที่ยวแรกในตอนเช้า" },
+                    { q: "วัฒนธรรมการรับประทานอาหารบนรถไฟ สามารถนำเบนโตะไปทานบนชินคันเซ็นได้หรือไม่?", a: "สามารถทำได้อย่างเปิดเผยและถือเป็นวัฒนธรรมที่เรียกว่า \"เอคิเบน\" (Ekiben) อย่างไรก็ตาม ควรงดเว้นการรับประทานอาหารบนรถไฟโดยสารท้องถิ่นหรือรถไฟใต้ดิน" },
+                    { q: "ตั๋วรถไฟลดราคาแบบต่างๆ มีเงื่อนไขการใช้งานที่ซับซ้อน จะทําความเข้าใจได้อย่างไร?", a: "ควรพิจารณาเลือกพาสโดยอิงจากแผนการเดินทางจริงเป็นหลัก หากเส้นทางมีการใช้รถไฟเอกชนปะปนกับ JR มากเกินไป การใช้ IC Card อาจช่วยลดความปวดหัวได้ดีกว่า" },
+                    { q: "การเดินทางจากโตเกียวเพื่อไปชมภูเขาไฟฟูจิ (Kawaguchiko) เส้นทางใดได้รับความนิยมที่สุด?", a: "มีทั้งตัวเลือกรถไฟตรง (Fuji Excursion) และรถบัสสายด่วน (Express Bus) จากสถานีชินจูกุ ซึ่งรถบัสมักได้รับความนิยมสูงเนื่องจากทำเวลาได้ดีและราคาประหยัดกว่า" },
+                    { q: "การเช่าจักรยานขี่เพื่อท่องเที่ยวในเมืองตามญี่ปุ่น มีข้อควรระวังทางกฎหมายจราจรอย่างไร?", a: "ผู้ขับขี่ต้องปฏิบัติตามกฎจราจรอย่างเคร่งครัด จอดรถในพื้นที่ที่ได้รับอนุญาตเท่านั้น ห้ามขี่ซ้อนท้าย และห้ามขี่จักรยานในขณะถือร่มหรือใช้โทรศัพท์มือถือ" },
+                    { q: "ทางเดินเชื่อมใต้ดินของสถานีรถไฟในเมืองใหญ่ สามารถเดินทะลุถึงกันหมดได้จริงหรือไม่?", a: "ในเมืองใหญ่อย่างโตเกียวหรือโอซาก้า สถานีรถไฟมักเชื่อมต่อกับห้างสรรพสินค้าใต้ดินที่มีขนาดมหึมา นักท่องเที่ยวควรยึดป้ายบอกทางออกสีเหลืองเป็นหลัก" },
+                    { q: "การเดินทางด้วยรถเข็นเด็กหรือวีลแชร์สำหรับผู้สูงอายุ มีความสะดวกบนระบบรถไฟญี่ปุ่นหรือไม่?", a: "สะดวกมากเนื่องจากการออกแบบโครงสร้างแบบอารยสถาปัตย์ (Universal Design) สถานีส่วนใหญ่มีลิฟต์ และสามารถขอให้เจ้าหน้าที่สถานีเตรียมทางลาด (Slope) ขึ้นรถไฟให้ได้" },
+                    { q: "รถไฟที่มีชื่อประเภท Local, Rapid, และ Express มีความแตกต่างในการให้บริการอย่างไร?", a: "Local จอดรับส่งทุกสถานี, Rapid ข้ามบางสถานีย่อย, และ Express จอดเฉพาะสถานีหลักขนาดใหญ่ การขึ้นขบวนผิดประเภทอาจทําให้รถไฟวิ่งเลยจุดหมายปลายทางได้" },
+                    { q: "หากท่าบัตรโดยสาร IC Card สูญหายระหว่างการเดินทาง สามารถอายัดและขอเงินคืนได้หรือไม่?", a: "หากเป็นบัตรแบบเติมเงินทั่วไปจะไม่สามารถระงับหรือขอคืนยอดเงินได้ แต่หากเป็นบัตรแบบลงทะเบียนชื่อส่วนบุคคลไว้ (Registered) จะสามารถขอออกบัตรใหม่พร้อมยอดเงินเดิมได้" }
+                ]
+            },
+            {
+                id: "etiquette",
+                title: "4. กฎหมาย Overtourism & มารยาท",
+                icon: `<svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>`,
+                bgColor: "bg-purple-100",
+                fullContent: `
+                    <div class="space-y-6">
+                        <div class="bg-purple-50 p-6 rounded-2xl shadow-sm border border-purple-200">
+                            <h4 class="font-bold text-purple-900 text-lg mb-4">🚨 กฎหมายบังคับใช้ใหม่ (สถานที่ยอดฮิต)</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-gray-700">
+                                <div class="bg-white p-4 rounded-xl shadow-sm">
+                                    <strong class="text-purple-800 text-base block mb-2">🏮 ย่านกิออน (เกียวโต)</strong>
+                                    ห้ามเข้าตรอกที่เป็น "ถนนส่วนบุคคล" เด็ดขาด หากฝ่าฝืนเข้าไปหรือแอบถ่ายรูปไมโกะ มีโทษ <strong class="text-red-600">ปรับทันที ¥10,000</strong> (อนุญาตให้เดินเฉพาะถนนหลักอย่าง Hanamikoji หรือริมคลอง Shirakawa)
+                                </div>
+                                <div class="bg-white p-4 rounded-xl shadow-sm">
+                                    <strong class="text-purple-800 text-base block mb-2">🗻 ภูเขาฟูจิ (Yoshida Trail)</strong>
+                                    ป้องกันการปีนรวดเดียว (Bullet Climbing) โดย <strong class="text-red-600">เก็บค่าธรรมเนียมบังคับ ¥4,000</strong> จำกัดนักปีน 4,000 คน/วัน และประตูปิดช่วง 14:00 - 03:00 น.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-800 mb-3">มารยาทพื้นฐานที่ห้ามละเลย</h4>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li>• <strong>การเดินทาง:</strong> ปิดเสียงโทรศัพท์ งดคุยโทรศัพท์บนรถไฟ</li>
+                                <li>• <strong>การทานอาหาร:</strong> ห้ามเดินกิน ให้ยืนทานหน้าร้านให้เสร็จ และห้ามปักตะเกียบลงชามข้าว (ถือเป็นลางร้าย)</li>
+                                <li>• <strong>การสูบบุหรี่:</strong> สูบในพื้นที่ที่จัดไว้เท่านั้น การเดินสูบในย่านธุรกิจมีโทษปรับ ¥2,000</li>
+                                <li>• <strong>การให้ทิป:</strong> ญี่ปุ่นไม่มีธรรมเนียมให้ทิป การให้ทิปถือเป็นการดูถูกบริการ</li>
+                            </ul>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "เหตุใดการค้นหาถังขยะสาธารณะตามท้องถนนในประเทศญี่ปุ่นจึงเป็นเรื่องยาก และควรจัดการขยะอย่างไร?", a: "เป็นผลจากนโยบายความมั่นคงและการจัดการขยะที่เข้มงวด นักท่องเที่ยวต้องพกถุงพลาสติกเก็บขยะไว้กับตัวเพื่อน่ากลับไปทิ้งที่โรงแรมหรือจุดทิ้งขยะเฉพาะหน้าร้านสะดวกซื้อ" },
+                    { q: "หากไม่มีทักษะทางภาษาอังกฤษและภาษาญี่ปุ่นเลย จะสามารถเอาชีวิตรอดจากการเดินทางด้วยตนเองได้หรือไม่?", a: "สามารถท่องเที่ยวได้อย่างราบรื่น โดยการประยุกต์ใช้เทคโนโลยี เช่น การแสดงภาพถ่ายจุดหมายปลายทาง และการใช้ฟีเจอร์กล้องของ Google Translate เพื่อสแกนแปลคันจิ" },
+                    { q: "ทำไมนักท่องเที่ยวชาวไทยที่ไปญี่ปุ่นมักบ่นถึงอาการเหนื่อยล้าและปวดเมื่อยขาอย่างรุนแรง?", a: "โครงสร้างผังเมืองบังคับให้ผู้คนต้องพึ่งพาการเดินเท้าและบันไดในสถานีรถไฟ ส่งผลให้ต้องเดินถึง 15,000-20,000 ก้าวต่อวัน การเลือกรองเท้าที่รองรับสรีระจึงเป็นสิ่งสำคัญ" },
+                    { q: "การค้นหาพื้นที่สำหรับสูบบุหรี่ในเมืองใหญ่มีขั้นตอนอย่างไร เพราะเหตุใดจึงห้ามสูบตามท้องถนน?", a: "กฎหมายท้องถิ่นห้ามการเดินสูบบุหรี่เพื่อป้องกันอันตรายจากกันบุหรี่ ผู้สูบต้องไปใช้งานในพื้นที่ที่จัดไว้เฉพาะ (Smoking Area) ตามสถานีรถไฟหรือหน้าร้านสะดวกซื้อบางสาขา" },
+                    { q: "การซื้อสตรีทฟู้ดและเดินรับประทานไปตามท้องถนน ถือเป็นการกระทำที่ผิดมารยาทในญี่ปุ่นหรือไม่?", a: "ถือเป็นพฤติกรรมที่ไม่เหมาะสมและเสียมารยาทอย่างยิ่ง ควรยืนรับประทานให้เสร็จบริเวณหน้าร้านที่ซื้อมา หรือหาพื้นที่นั่งพักผ่อนที่เป็นสัดส่วนเพื่อไม่ให้รบกวนผู้สัญจร" },
+                    { q: "กฎและมารยาทข้อบังคับในการใช้โทรศัพท์มือถือขณะโดยสารรถไฟในประเทศญี่ปุ่น มีรายละเอียดอย่างไร?", a: "ห้ามส่งเสียงคุยโทรศัพท์โดยเด็ดขาด และผู้โดยสารจะต้องตั้งค่าโทรศัพท์ให้อยู่ในโหมดสั่น (Manner Mode) เพื่อรักษาสภาพแวดล้อมที่เงียบสงบและให้เกียรติผู้โดยสารท่านอื่น" },
+                    { q: "การยกกล้องขึ้นถ่ายภาพเด็กนักเรียนหรือผู้คนตามท้องถนน ถือเป็นการละเมิดสิทธิและผิดกฎหมายหรือไม่?", a: "กฎหมายคุ้มครองสิทธิส่วนบุคคลของญี่ปุ่นมีความเข้มงวดมาก การถ่ายภาพบุคคลอื่นโดยพลการอาจถูกเจ้าตัวหรือครูตักเตือนให้ลบทิ้ง และอาจน่าไปสู่ปัญหาทางกฎหมายได้" },
+                    { q: "นักท่องเที่ยวที่มีรอยสักบนร่างกาย สามารถเข้าใช้บริการแช่น้ำพุร้อน (Onsen) สาธารณะได้หรือไม่?", a: "สถานบริการออนเซ็นสาธารณะส่วนใหญ่มีกฎระเบียบห้ามผู้มีรอยสักเข้าใช้บริการอย่างเด็ดขาด ทางออกคือการเลือกจองที่พักที่มีบริการออนเซ็นส่วนตัว (Private Onsen)" },
+                    { q: "ค่าครองชีพและราคาอาหารทั่วไปในญี่ปุ่นมีราคาแพงจนเข้าถึงยากจริงหรือไม่ หากไม่กินข้าวกล่อง?", a: "ร้านอาหารท้องถิ่นทั่วไป เช่น ร้านอาหารชุด (Teishoku) ร้านอุดัง หรือร้านข้าวหน้าเนื้อ มีราคาเฉลี่ยเพียง 500-1,000 เยน ซึ่งจับต้องได้และไม่แพงไปกว่าการซื้อข้าวกล่องหลายมื้อ" },
+                    { q: "การเดินทางท่องเที่ยวคนเดียว (Solo Travel) ในประเทศญี่ปุ่น มีความเสี่ยงหรือมีความปลอดภัยระดับใด?", a: "ญี่ปุ่นเป็นประเทศที่ได้รับการจัดอันดับว่าปลอดภัยที่สุดแห่งหนึ่งของโลก การเที่ยวคนเดียวมีความปลอดภัยสูงมาก แต่ยังคงแนะนำให้จัดทําประกันการเดินทางเพื่อรองรับเหตุไม่คาดฝัน" }
+                ]
+            },
+            {
+                id: "hotel-tips",
+                title: "5. บริการโรงแรม & การส่งกระเป๋า",
+                icon: `<svg class="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>`,
+                bgColor: "bg-teal-100",
+                fullContent: `
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                        <div class="space-y-6">
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                                <h5 class="font-bold text-teal-800 mb-3">🏨 วัฒนธรรมโรงแรมและเรียวกัง</h5>
+                                <p class="text-xs text-gray-600 leading-relaxed mb-3">การเข้าพักเน้นความเกรงใจ (Enryo) หากพักเรียวกัง ต้องถอดรองเท้าไว้โถงหน้า ใส่เฉพาะสลิปเปอร์ที่จัดไว้ให้ และห้ามใส่สลิปเปอร์เหยียบเสื่อทาทามิเด็ดขาด</p>
+                            </div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                                <h5 class="font-bold text-teal-800 mb-3">♨️ กฎเหล็กการแช่ออนเซ็น</h5>
+                                <ul class="text-xs text-gray-600 space-y-2 leading-relaxed">
+                                    <li>1. ต้องนั่งบนเก้าอี้และอาบน้ำล้างฟองออกให้สะอาดก่อนลงสระ</li>
+                                    <li>2. <strong>ต้องเปลือยกายทั้งหมด</strong> ห้ามใส่ชุดว่ายน้ำ</li>
+                                    <li>3. หากมีรอยสักเล็กๆ ให้ใช้พลาสเตอร์ปิดทับ</li>
+                                    <li>4. ห้ามใช้โทรศัพท์หรือกล้องถ่ายรูปในพื้นที่เปลี่ยนเสื้อผ้าเด็ดขาด</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                            <h5 class="font-bold text-teal-800 mb-3">📦 บริการส่งกระเป๋า (Takkyubin)</h5>
+                            <p class="text-xs text-gray-600 mb-4 leading-relaxed">ส่งกระเป๋าข้ามเมืองหรือไปสนามบินด้วย Yamato Transport (แมวดำ) ควรส่งล่วงหน้าอย่างน้อย 1 วัน โดยชื่อผู้รับต้องตรงกับชื่อผู้จองโรงแรม</p>
+                            <div class="overflow-x-auto">
+                                <table class="w-full text-xs text-gray-600 border-collapse">
+                                    <thead class="bg-gray-50 border-b border-gray-200">
+                                        <tr>
+                                            <th class="py-2 px-3 text-left">ขนาด (กว้าง+ยาว+สูง)</th>
+                                            <th class="py-2 px-3 text-left">น้ำหนักสูงสุด</th>
+                                            <th class="py-2 px-3 text-right">ราคา (เยน)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr class="border-b border-gray-100">
+                                            <td class="py-2 px-3">Size 140 (รวม 140 ซม.)</td>
+                                            <td class="py-2 px-3">20 กก.</td>
+                                            <td class="py-2 px-3 text-right">¥2,780</td>
+                                        </tr>
+                                        <tr class="border-b border-gray-100">
+                                            <td class="py-2 px-3">Size 160 (รวม 160 ซม.)</td>
+                                            <td class="py-2 px-3">25 กก.</td>
+                                            <td class="py-2 px-3 text-right">¥3,160</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-2 px-3">Size 200 (รวม 200 ซม.)</td>
+                                            <td class="py-2 px-3">30 กก.</td>
+                                            <td class="py-2 px-3 text-right">¥5,410</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "ทําไมการค้นหาห้องพักโรงแรมประเภท \"ปลอดบุหรี่ (Non-Smoking)\" จึงเป็นเรื่องยากในญี่ปุ่น?", a: "ประชากรวัยทํางานและพนักงานบริษัทของญี่ปุ่นยังคงมีวัฒนธรรมการสูบบุหรี่ที่แพร่หลาย โรงแรมจึงต้องจัดสรรสัดส่วนห้องสูบบุหรี่ไว้มาก นักท่องเที่ยวจึงต้องแย่งกันจองล่วงหน้า" },
+                    { q: "โรงแรมในโดเกียวและโอซาก้าย่านใดที่คนไทยนิยมเข้าพัก และเอื้อต่อการเดินทางมากที่สุด?", a: "โดเกียว: ชินจูกุ, อุเอโนะ, อาซากุสะ (ค่าเฉลี่ย 2,500-4,000 บาท/คืน) โอซาก้า: นัมบะ, ชินไซบาชิ (1,800-3,000 บาท/คืน) เพราะเชื่อมต่อรถไฟสายหลักและมีร้านอาหาร" },
+                    { q: "ขนาดพื้นที่ของห้องพักโรงแรมในญี่ปุ่นแคบมากจริงหรือไม่ และเป็นปัญหาต่อการจัดกระเป๋าไหม?", a: "จริง โดยเฉพาะกลุ่ม Business Hotel ซึ่งออกแบบพื้นที่มาอย่างจํากัด การเปิดกางกระเป๋าเดินทางใบใหญ่แบบฝาพับอาจต้องท่าบนเตียงนอนหรือบริเวณหน้าประตูห้องน้ำ" },
+                    { q: "การเข้าพักในที่พักแบบดั้งเดิม หรือ เรียวกัง (Ryokan) มีข้อควรระวังหรือมารยาทที่ต้องทราบหรือไม่?", a: "ต้องถอดรองเท้าและเปลี่ยนเป็นสลิปเปอร์ก่อนเข้าสู่พื้นที่ด้านใน เคารพและตรงต่อเวลาในการรับประทานอาหารที่โฮสต์จัดเตรียม และศึกษาธรรมเนียมการใช้ห้องอาบน้ำรวม" },
+                    { q: "ลักษณะของเต้ารับและหัวปลั๊กไฟในญี่ปุ่นเป็นรูปแบบใด จําเป็นต้องพกอะแดปเตอร์แปลงไฟไปหรือไม่?", a: "ญี่ปุ่นใช้ระบบไฟฟ้า 100V และปลั๊กไฟแบบ Type A (2ขาแบนขนาน) หากเครื่องใช้ไฟฟ้าจากไทยมีหัวปลั๊กแบบขากลม จําเป็นต้องเตรียมหัวแปลงและปลั๊กพ่วงไปด้วย" },
+                    { q: "การเชื่อมต่ออินเทอร์เน็ต ควรเลือกใช้บริการรูปแบบใด ระหว่าง Pocket WiFi, โรมมิ่ง หรือ eSIM?", a: "eSIM กำลังได้รับความนิยมสูงสุดเนื่องจากความสะดวกที่ไม่ต้องเปลี่ยนซิมพลาสติกและไม่เพิ่มน้ำหนักกระเป๋า ส่วน Pocket WiFi เหมาะสำหรับการเดินทางแบบกลุ่มครอบครัว" },
+                    { q: "ทำไมนักท่องเที่ยวชาวไทยจึงนิยมจองที่พักในย่านอุเอโนะ (Ueno) และมีสถานที่ช้อปปิ้งใดที่โดดเด่น?", a: "อุเอโนะเป็นจุดหมายของรถไฟตรง Keisei Skyliner จากสนามบิน และเป็นที่ตั้งของ \"ตึกม่วง (Takeya)\" ซึ่งเป็นศูนย์รวมสินค้าอุปโภคบริโภค เครื่องสําอาง ที่มีบริการขอคืนภาษีสะดวก" },
+                    { q: "ระบบปรับอากาศและเครื่องทําความร้อนภายในห้องพักโรงแรม สามารถปรับอุณหภูมิเองได้อย่างอิสระหรือไม่?", a: "โรงแรมหลายแห่งใช้ระบบควบคุมอุณหภูมิแบบส่วนกลาง (Centralized) ทําให้ในช่วงฤดูหนาว ห้องพักจะถูกจ่ายความร้อนจนแห้งและอึดอัด นักท่องเที่ยวอาจต้องเปิดหน้าต่างเพื่อระบายอากาศ" },
+                    { q: "การเลือกจองที่พักผ่านแพลตฟอร์ม Airbnb ในประเทศญี่ปุ่น มีความปลอดภัยและถูกกฎหมายหรือไม่?", a: "ถูกกฎหมายภายใต้พระราชบัญญัติธุรกิจที่พักแรม (Minpaku) แต่ผู้เข้าพักต้องศึกษาเงื่อนไขการรับรหัสผ่านเข้าห้องให้ละเอียด และปฏิบัติดามกฎการคัดแยกขยะอย่างเคร่งครัด" },
+                    { q: "หากต้องการจองที่พักเพื่อชมทัศนียภาพของภูเขาไฟฟูจิ ควรเลือกที่พักในบริเวณใดของทะเลสาบคาวากุจิโกะ?", a: "ควรเลือกจองที่พักที่ตั้งอยู่บริเวณชายฝั่งทิศเหนือ (Northern Shore) ของทะเลสาบ เนื่องจากเป็นมุมที่จะมองเห็นภูเขาไฟฟูจิสะท้อนผิวน้ำได้อย่างชัดเจนโดยไม่มีอาคารบดบัง" }
+                ]
+            },
+            {
+                id: "shopping",
+                title: "6. ช้อปปิ้ง & คืนภาษี Refund Method",
+                icon: `<svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>`,
+                bgColor: "bg-orange-100",
+                fullContent: `
+                    <div class="space-y-6">
+                        <div class="bg-orange-50 p-6 rounded-2xl border border-orange-200 shadow-sm">
+                            <h4 class="font-bold text-orange-900 text-lg mb-4">🔄 ระบบคืนภาษีแบบใหม่ (เริ่ม 1 พ.ย. 2026)</h4>
+                            <p class="text-sm text-gray-700 mb-4 leading-relaxed">การเปลี่ยนแปลงครั้งใหญ่! รัฐบาลยกเลิกการลดภาษีที่จุดขาย เพื่อป้องกันการนำสินค้าไปขายต่อ</p>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                                    <strong class="text-orange-800 block mb-2">เมื่อซื้อของที่ร้าน</strong>
+                                    <ul class="text-xs text-gray-600 space-y-1">
+                                        <li>• จ่ายราคาเต็มที่รวมภาษี 10%</li>
+                                        <li>• รับใบเสร็จแบบมี QR Code</li>
+                                    </ul>
+                                </div>
+                                <div class="bg-white p-4 rounded-xl shadow-sm border border-gray-100">
+                                    <strong class="text-orange-800 block mb-2">วิธีขอเงินคืน (ที่สนามบิน)</strong>
+                                    <ul class="text-xs text-gray-600 space-y-1">
+                                        <li>• สแกนพาสปอร์ตและใบเสร็จที่ตู้คีออสก์</li>
+                                        <li>• ระบบจะเชื่อมกับศุลกากร (Customs Confirmation)</li>
+                                        <li>• รับเงินคืนเข้าบัตรเครดิต/เงินสด</li>
+                                        <li>• <span class="text-red-500 font-semibold">เผื่อเวลาที่สนามบินเพิ่ม 1-2 ชม.</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <h4 class="font-bold text-gray-800 mb-2">เทคนิคส่วนลดเพิ่มเติม</h4>
+                            <p class="text-sm text-gray-600">นอกจากรับภาษีคืน ร้านดังอย่าง Don Quijote หรือ Bic Camera มักมีคูปองลดเพิ่มอีก 5-7% หากจ่ายผ่านบัตร Visa Contactless หรือ PayPay</p>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "บัตร Travel Card (YouTrip, SCB Planet, Krungthai Travel Card) บัตรไหนมีความคุ้มค่าที่สุด?", a: "ทุกบัตรมีจุดเด่นในการยกเว้นค่าธรรมเนียมความเสี่ยงอัตราแลกเปลี่ยน 2.5% ขึ้นอยู่กับความสะดวกในการผูกบัญชีธนาคารดันทาง และโปรโมชั่นเสริมในช่วงนั้นๆ" },
+                    { q: "เดินทางไปเที่ยวญี่ปุ่น 7 วัน ควรแลกเงินสด (ธนบัตรเยน) ติดตัวไปประมาณเท่าไหร่ดี?", a: "แม้จะใช้บัตรได้สะดวกขึ้น แต่ควรพกเงินสดติดตัวอย่างน้อย 50,000-150,000 เยน เพื่อรองรับการใช้จ่ายในร้านอาหารท้องถิ่น วัด และตู้หยอดเหรียญ" },
+                    { q: "ในประเทศญี่ปุ่น สามารถใช้ระบบสแกนจ่าย QR Code (เช่น PromptPay, Alipay) ได้หรือไม่?", a: "ห้างสรรพสินค้าและร้านค้าขนาดใหญ่รองรับระบบ Alipay+ และ UnionPay QR ซึ่งสามารถใช้แอปพลิเคชันธนาคารไทย (เช่น K PLUS) สแกนจ่ายได้โดยตรง" },
+                    { q: "สามารถน่าบัตร Travel Card ไปกดเงินสดจากตู้ ATM ในประเทศญี่ปุ่นได้หรือไม่?", a: "ทําได้อย่างสะดวกสบาย โดยเฉพาะการใช้งานที่ตู้ ATM ของร้าน 7-Eleven ซึ่งมีเมนูภาษาไทยและภาษาอังกฤษ และมักมีโปรโมชั่นฟรีค่าธรรมเนียมการกดเงิน" },
+                    { q: "ร้านอาหารท้องถิ่น หรือร้านราเมนแบบตู้กดคูปองหน้าร้าน รับชำระด้วยบัตรเครดิดหรือไม่?", a: "ร้านอาหารประเภทนี้รวมถึงร้านขนาดเล็กในต่างจังหวัดส่วนใหญ่ยังคงรับเฉพาะเงินสดเท่านั้น การพกธนบัตรและเหรียญจึงเป็นสิ่งจำเป็น" },
+                    { q: "การนำบัตรเครดิดทั่วไปไปรูดซื้อสินค้าในญี่ปุ่น จะถูกชาร์จค่าธรรมเนียมเพิ่มเติมเท่าไหร่?", a: "บัตรเครดิดทั่วไป (ที่มิใช่บัตร Travel Card) จะมีการชาร์จค่าธรรมเนียมความเสี่ยงจากการแปลงสกุลเงินต่างประเทศอยู่ที่ประมาณ 2.5% ของยอดใช้จ่าย" },
+                    { q: "ขั้นตอนการทํา Tax Refund (ขอคืนภาษี) สำหรับนักท่องเที่ยวในญี่ปุ่น ต้องทำอย่างไร?", a: "สามารถทำได้ทันที ณ จุดชำาระเงินของร้านค้าที่ร่วมรายการ (Tax-free shops) โดยการแสดงพาสปอร์ตเพื่อรับส่วนลดภาษีบริโภคสำหรับสินค้าอุปโภคบริโภค" },
+                    { q: "ตู้ ATM ในญี่ปุ่นมีเมนูภาษาต่างประเทศรองรับนักท่องเที่ยวหรือไม่?", a: "ตู้ ATM ของไปรษณีย์ญี่ปุ่นกว่า 31,000 แห่ง และตู้ตามร้านสะดวกซื้อ มีระบบรองรับบัตรเครือข่ายสากล (Visa, Mastercard, Cirrus) พร้อมเมนูภาษาต่างประเทศ" },
+                    { q: "การพกเงินสดจํานวนมากหลักแสนเยนติดตัวขณะท่องเที่ยวถือเป็นความเสี่ยงหรืออันดรายหรือไม่?", a: "ญี่ปุ่นเป็นประเทศที่มีอัตราการเกิดอาชญากรรมทางทรัพย์สินที่ด่ามาก การพกเงินสดจํานวนมากจึงมีความปลอดภัยสูงเมื่อเทียบกับจุดหมายปลายทางอื่นๆ" },
+                    { q: "บัตร IC Card (Suica, Pasmo) สามารถเดิมเงินผ่านการดัดบัตรเครดิตได้หรือไม่?", a: "หากเป็นบัตรพลาสติกแข็งต้องเดิมด้วยเงินสดผ่านตู้เท่านั้น แต่หากเพิ่มบัตรเข้าในระบบ Apple Wallet จะสามารถเดิมเงินผ่านบัตรเครดิดหรือ Travel Card ได้ทันที" },
+                    { q: "เหรียญมูลค่า 1 เยน และ 5 เยน สามารถน่าไปใช้ประโยชน์อะไรได้บ้าง เพราะตู้กดน้ำไม่รับ?", a: "สามารถใช้ชำระเงินได้ที่ซูเปอร์มาร์เก็ดหรือร้านสะดวกซื้อที่มีพนักงานคิดเงิน และชาวญี่ปุ่นนิยมใช้เหรียญ 5 เยนในการทำบุญที่วัดหรือศาลเจ้าเพื่อความเป็นสิริมงคล" },
+                    { q: "วัฒนธรรมการให้ทิป (Tipping) พนักงานร้านอาหารหรือโรงแรมในญี่ปุ่น มีหรือไม่?", a: "ประเทศญี่ปุ่นไม่มีวัฒนธรรมการให้ทิป การชำระเงินตามจํานวนที่ระบุในใบเสร็จหรือบิลเรียกเก็บถือเป็นสิ่งที่ถูกต้องและเพียงพอแล้ว" },
+                    { q: "การใช้แอปพลิเคชันสแกนจ่ายด้วย QR Code มีข้อได้เปรียบเรื่องอัตราแลกเปลี่ยนอย่างไร?", a: "การสแกนจ่ายผ่านระบบพันธมิตร (เช่น Alipay+) มักให้อัตราแลกเปลี่ยนที่ใกล้เคียงกับเรทตลาดกลาง และไม่มีการบวกค่าธรรมเนียมความเสี่ยงเพิ่มเดิม" },
+                    { q: "หากยอดเงินเยนในบัตร Travel Card ไม่เพียงพอ สามารถใช้บัตรรูดโดยดัดเป็นยอดเงินบาทได้หรือไม่?", a: "บัตรบางประเภทหากมีการผูกบัญชีออมทรัพย์ไว้ ระบบประมวลผลสามารถแลกเปลี่ยนสกุลเงินอัตโนมัติเพื่ออนุมัติการชำระเงินได้ทันทีเมื่อยอดเยนไม่พอ" },
+                    { q: "บัตรเครดิดเครือข่าย JCB มีความจำเป็นหรือมอบสิทธิพิเศษอะไรบ้างเมื่อใช้ในประเทศญี่ปุ่น?", a: "บัตร JCB ได้รับการยอมรับอย่างกว้างขวางในฐานะเครือข่ายท้องถิ่น มักมีโปรโมชั่นส่วนลดพิเศษ และให้สิทธิ์ในการเข้าใช้บริการห้องรับรอง (Lounge) ที่สนามบิน" },
+                    { q: "หากต้องการแลกเงินเยนที่สนามบินในประเทศญี่ปุ่นเลย จะได้อัตราแลกเปลี่ยนที่ดีหรือไม่?", a: "สามารถกระทำได้ แต่โดยทั่วไปอัตราแลกเปลี่ยนที่เคาน์เตอร์สนามบินมักจะเสียเปรียบและมีส่วนต่างที่กว้างกว่าการแลกจากร้านแลกเงินในไทยหรือใช้ Travel Card" },
+                    { q: "การซื้อของมูลค่าน้อยในร้านสะดวกซื้อ (7-Eleven, Lawson, FamilyMart) สามารถจ่ายด้วยบัตรได้ไหม?", a: "ร้านสะดวกซื้อทุกแห่งรองรับการชำระเงินด้วยบัตรเครดิดและ Travel Card อย่างสมบูรณ์แบบ แม้ว่าสินค้าที่ซื้อจะมีมูลค่าเพียงหลักร้อยเยนก็ตาม" }
+                ]
+            },
+            {
+                id: "departure",
+                title: "7. การเดินทางกลับ & แบล็คลิสต์ค่าพยาบาล",
+                icon: `<svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>`,
+                bgColor: "bg-indigo-100",
+                fullContent: `
+                    <div class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                                <h4 class="font-bold text-indigo-800 mb-3">🚆 ไปสนามบิน</h4>
+                                <ul class="text-xs text-gray-600 space-y-3 leading-relaxed">
+                                    <li><strong>Narita (NRT):</strong> Keisei Skyliner (¥2,470) หรือ N'EX (แบบไป-กลับ ¥5,200 จะคุ้มกว่า)</li>
+                                    <li><strong>Haneda (HND):</strong> นั่ง Keikyu Line หรือ Tokyo Monorail เข้าใจกลางเมืองได้ง่าย</li>
+                                </ul>
+                            </div>
+                            <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                                <h4 class="font-bold text-indigo-800 mb-3">📞 ติดต่อฉุกเฉินสำหรับชาวไทย</h4>
+                                <ul class="text-xs text-gray-600 space-y-2">
+                                    <li class="flex justify-between border-b pb-1"><span>เหตุด่วน/ตำรวจ:</span> <strong>110</strong></li>
+                                    <li class="flex justify-between border-b pb-1"><span>รถพยาบาล/ดับเพลิง:</span> <strong>119</strong></li>
+                                    <li class="flex justify-between border-b pb-1"><span>Japan Visitor Hotline (มีล่าม):</span> <strong>050-3816-2787</strong></li>
+                                    <li class="flex justify-between pt-1"><span>สถานทูตไทย (โตเกียว):</span> <strong>+81 3 5789 2433</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-red-50 p-6 rounded-2xl shadow-sm border border-red-200">
+                            <h4 class="font-bold text-red-900 text-lg mb-3">🚨 กฎระเบียบเข้มงวดปี 2026</h4>
+                            <div class="space-y-3">
+                                <div class="bg-white p-4 rounded-xl">
+                                    <strong class="text-red-700 block text-sm mb-1">แบล็คลิสต์ค่ารักษาพยาบาล</strong>
+                                    <p class="text-xs text-gray-700">หากนักท่องเที่ยวมีประวัติค้างชำระค่ารักษาเกิน <strong>¥10,000</strong> จะถูกบันทึกเข้าระบบ ตม. และ <strong class="text-red-600">ถูกปฏิเสธการเข้าเมืองในครั้งถัดไปทันที</strong> แนะนำให้ซื้อประกันเดินทางแบบ Cashless (สำรองจ่าย) ล่วงหน้าเสมอ</p>
+                                </div>
+                                <div class="bg-white p-4 rounded-xl">
+                                    <strong class="text-red-700 block text-sm mb-1">ของห้ามนำกลับไทย</strong>
+                                    <p class="text-xs text-gray-700">ระวังผลไม้สด พืชผัก หรือเนื้อสัตว์แปรรูปทุกชนิด หากไม่มีใบรับรองศุลกากร ถือว่าผิดกฎหมายไทย</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                faqs: [
+                    { q: "น้ำประปาที่ให้บริการภายในห้องพักโรงแรมหรือห้องน้ำสาธารณะในญี่ปุ่น สามารถใช้ดื่มได้อย่างปลอดภัยหรือไม่?", a: "ระบบบำบัดน้ำประปาทั่วประเทศญี่ปุ่นมีมาตรฐานด้านสุขอนามัยที่สูงมาก นักท่องเที่ยวสามารถรองน้ำจากก๊อกในห้องพักเพื่อดื่มได้อย่างปลอดภัยปราศจากสารดกค้าง" },
+                    { q: "ในกรณีที่ลืมกระเป๋าหรือท่าสิ่งของมีค่าสูญหายบนรถไฟหรือตามสถานที่สาธารณะ ควรดำเนินการติดต่อหน่วยงานใด?", a: "ควรระบุสายรถไฟและรีบติดต่อศูนย์รับแจ้งของหาย (Lost & Found) ของสถานีนั้นๆ หรือเข้าแจ้งป้อมตำรวจท้องถิ่น (Koban) โดยอัดราการได้รับของคืนในประเทศญี่ปุ่นมีสถิติที่สูงมาก" },
+                    { q: "การค้นหาร้านอาหารที่รองรับผู้บริโภคมังสวิรัติ หรืออาหารที่ได้รับเครื่องหมายฮาลาลในญี่ปุ่น มีความยากลำบากหรือไม่?", a: "อาจพบความลำบากในพื้นที่ชนบท แต่ในเมืองท่องเที่ยวหลักๆ เริ่มมีการขยายตัวของร้านอาหารที่รองรับไลฟ์สไตล์นี้ ควรพึ่งพาแอปพลิเคชันหรือแพลตฟอร์มที่รวบรวมพิกัดร้านเฉพาะทาง" },
+                    { q: "การเดินทางไปท่องเที่ยวประเทศญี่ปุ่นในช่วงเทศกาลปีใหม่ (ปลายเดือนธันวาคมถึงต้นเดือนมกราคม) มีข้อเสียอย่างไร?", a: "เป็นช่วงที่มีสภาพอากาศหนาวจัด และสถานที่ท่องเที่ยว ร้านค้ารายย่อย รวมถึงพิพิธภัณฑ์หลายแห่งมักปิดทำการเพื่อเฉลิมฉลองวันหยุดยาว ทำให้บรรยากาศค่อนข้างเงียบเหงา" },
+                    { q: "การนำอากาศยานไร้คนขับ หรือ โดรน (Drone) ไปบินเพื่อถ่ายท่าภาพถ่ายทางอากาศในประเทศญี่ปุ่น มีข้อห้ามทางกฎหมายอย่างไร?", a: "กฎหมายการบินและควบคุมโดรนของญี่ปุ่นมีความเข้มงวดระดับสูงสุด ห้ามทำการบินในเขดพื้นที่ที่มีประชากรหนาแน่น สวนสาธารณะ หรือศาลเจ้าโดยเด็ดขาด หากฝ่าฝืนมีโทษรุนแรง" }
+                ]
+            }
+        ];
+
+        // --- Smart Links Injector for FAQs ---
+        function injectLinks(text) {
+            let result = text;
+            
+            // 1. รถไฟ / JR Pass
+            if (result.includes("JR Pass")) {
+                result = result.replace("JR Pass", '<a href="https://www.trip.com/t/ybrwi0xpBU2" target="_blank" class="text-red-600 hover:text-red-800 underline font-bold">JR Pass 🎟️</a>');
+            } else if (result.includes("ชินคันเซ็น")) {
+                result = result.replace("ชินคันเซ็น", '<a href="https://www.trip.com/t/ybrwi0xpBU2" target="_blank" class="text-red-600 hover:text-red-800 underline font-bold">ชินคันเซ็น 🚄</a>');
+            } else if (result.includes("รถไฟ")) {
+                result = result.replace("รถไฟ", '<a href="https://www.trip.com/t/ybrwi0xpBU2" target="_blank" class="text-red-600 hover:text-red-800 underline font-bold">รถไฟ 🚆</a>');
+            }
+
+            // 2. ประกัน
+            if (result.includes("ประกันการเดินทาง")) {
+                result = result.replace("ประกันการเดินทาง", '<a href="https://prakun.com/travel-insurance/?agt_id=18120" target="_blank" class="text-green-600 hover:text-green-800 underline font-bold">ประกันการเดินทาง 🛡️</a>');
+            } else if (result.includes("ประกันเดินทาง")) {
+                result = result.replace("ประกันเดินทาง", '<a href="https://prakun.com/travel-insurance/?agt_id=18120" target="_blank" class="text-green-600 hover:text-green-800 underline font-bold">ประกันเดินทาง 🛡️</a>');
+            } else if (result.includes("ค่ารักษาพยาบาล")) {
+                result = result.replace("ค่ารักษาพยาบาล", '<a href="https://prakun.com/travel-insurance/?agt_id=18120" target="_blank" class="text-green-600 hover:text-green-800 underline font-bold">ค่ารักษาพยาบาล 🏥</a>');
+            }
+
+            // 3. eSIM / เน็ต
+            if (result.includes("eSIM")) {
+                result = result.replace("eSIM", '<a href="https://www.trip.com/t/mQXsVLEk6U2" target="_blank" class="text-orange-600 hover:text-orange-800 underline font-bold">eSIM 📶</a>');
+            } else if (result.includes("Pocket WiFi")) {
+                result = result.replace("Pocket WiFi", '<a href="https://www.trip.com/t/mQXsVLEk6U2" target="_blank" class="text-orange-600 hover:text-orange-800 underline font-bold">Pocket WiFi 📶</a>');
+            } else if (result.includes("อินเทอร์เน็ต")) {
+                result = result.replace("อินเทอร์เน็ต", '<a href="https://www.trip.com/t/mQXsVLEk6U2" target="_blank" class="text-orange-600 hover:text-orange-800 underline font-bold">อินเทอร์เน็ต 🌐</a>');
+            }
+
+            // 4. ที่พัก / โรงแรม
+            if (result.includes("โรงแรม")) {
+                result = result.replace("โรงแรม", '<a href="https://www.trip.com/t/jGWFCSPj6U2" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-bold">โรงแรม 🏨</a>');
+            } else if (result.includes("ที่พัก")) {
+                result = result.replace("ที่พัก", '<a href="https://www.trip.com/t/jGWFCSPj6U2" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-bold">ที่พัก 🏨</a>');
+            } else if (result.includes("เรียวกัง")) {
+                result = result.replace("เรียวกัง", '<a href="https://www.trip.com/t/jGWFCSPj6U2" target="_blank" class="text-blue-600 hover:text-blue-800 underline font-bold">เรียวกัง 👘</a>');
+            }
+            
+            return result;
+        }
+
+        function renderGuides() {
+            const sidebarNav = document.getElementById('sidebar-nav');
+            const guideContentArea = document.getElementById('guide-content-area');
+            
+            guideData.forEach(section => {
+                const navItem = document.createElement('li');
+                navItem.innerHTML = `<a href="#${section.id}" class="block p-2 hover:bg-red-50 rounded transition text-gray-600 hover:text-red-600">${section.title}</a>`;
+                sidebarNav.appendChild(navItem);
+
+                const container = document.createElement('section');
+                container.id = section.id;
+                container.className = 'scroll-mt-24';
+                
+                let innerHtml = `
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="${section.bgColor} p-2 rounded-lg">${section.icon}</div>
+                        <h2 class="text-2xl font-bold">${section.title}</h2>
+                    </div>
+                `;
+
+                if (section.fullContent) {
+                    innerHtml += section.fullContent;
+                }
+
+                // Render FAQs (Updated to Expanded Static Divs)
+                if (section.faqs && section.faqs.length > 0) {
+                    let faqHtml = `
+                    <div class="mt-8 border-t border-gray-200 pt-6">
+                        <h4 class="font-bold text-lg mb-4 flex items-center text-gray-800">
+                            <span class="mr-2">💬</span> คำถามยอดฮิต (Q&A) ประจำหมวดหมู่
+                        </h4>
+                        <div class="space-y-4">
+                    `;
+                    
+                    section.faqs.forEach((faq) => {
+                        faqHtml += `
+                            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                                <div class="p-4 font-medium text-gray-900 bg-gray-50 border-b border-gray-100">
+                                    <h2 class="text-sm font-bold text-gray-800">Q: ${faq.q}</h2>
+                                </div>
+                                <div class="p-4 leading-relaxed text-gray-600 text-sm">
+                                    <strong class="text-green-600 block mb-1">A:</strong> ${injectLinks(faq.a)}
+                                </div>
+                            </div>
+                        `;
+                    });
+
+                    faqHtml += `</div></div>`;
+                    innerHtml += faqHtml;
+                }
+
+                container.innerHTML = innerHtml;
+                guideContentArea.appendChild(container);
+            });
+        }
+
+        function showStep(stepNum) {
+            document.querySelectorAll('.step-content').forEach(s => s.classList.remove('active'));
+            document.getElementById(`step-${stepNum}`).classList.add('active');
+            document.getElementById('progress').style.width = `${(stepNum / 7) * 100}%`;
+        }
+
+        function selectCity(city) {
+            plannerData.city = city;
+            
+            // Generate dynamic destination buttons
+            const destContainer = document.getElementById('destination-buttons');
+            destContainer.innerHTML = '';
+            
+            if(destinationsData[city]) {
+                destinationsData[city].forEach(dest => {
+                    destContainer.innerHTML += `
+                        <button type="button" onclick="toggleDestination(this, '${dest}')" class="dest-btn p-3 border-2 border-gray-100 rounded-xl hover:border-red-500 hover:bg-red-50 transition text-sm font-bold text-left flex items-center justify-between">
+                            <span>${dest}</span>
+                        </button>`;
+                });
+            }
+            
+            selectedDestinations = []; // reset
+            document.getElementById('custom-dest-input').value = '';
+            
+            showStep(2);
+        }
+
+        function toggleDestination(btn, destName) {
+            const index = selectedDestinations.indexOf(destName);
+            if (index > -1) {
+                selectedDestinations.splice(index, 1);
+                btn.classList.remove('border-red-500', 'bg-red-50');
+                btn.classList.add('border-gray-100');
+            } else {
+                selectedDestinations.push(destName);
+                btn.classList.remove('border-gray-100');
+                btn.classList.add('border-red-500', 'bg-red-50');
+            }
+        }
+
+        function confirmDestinations() {
+            let allDests = [...selectedDestinations];
+            const customInput = document.getElementById('custom-dest-input').value.trim();
+            
+            if (customInput) {
+                allDests.push(customInput);
+            }
+            
+            plannerData.destinations = allDests.join(', ');
+            showStep(3);
+        }
+
+        function saveStepData(key, value, nextStepNum) {
+            plannerData[key] = value;
+            showStep(nextStepNum);
+        }
+
+        function toggleStyle(btn, styleName) {
+            const index = selectedStyles.indexOf(styleName);
+            if (index > -1) {
+                // If already selected, remove it
+                selectedStyles.splice(index, 1);
+                btn.classList.remove('border-red-500', 'bg-red-50');
+                btn.classList.add('border-gray-100');
+            } else {
+                // If not selected, add it
+                selectedStyles.push(styleName);
+                btn.classList.remove('border-gray-100');
+                btn.classList.add('border-red-500', 'bg-red-50');
+            }
+        }
+
+        function finishPlanner() {
+            if (selectedStyles.length === 0) {
+                alert("กรุณาเลือกสไตล์การท่องเที่ยวอย่างน้อย 1 ข้อครับ");
+                return;
+            }
+            
+            plannerData.style = selectedStyles.join(' และ ');
+            showStep('result');
+            renderResultSummary();
+        }
+
+        function renderResultSummary() {
+            const { city, destinations, days, month, budget, style } = plannerData;
+            
+            let destTextDisplay = destinations ? `จุดเช็คอิน: ${destinations}` : 'ไม่ได้ระบุสถานที่เฉพาะเจาะจง';
+            document.getElementById('planner-summary').innerHTML = `<strong>เมือง:</strong> ${city} | <strong>เวลา:</strong> ${days} วัน | <strong>ช่วง:</strong> ${month} <br> <strong>สไตล์:</strong> ${style} <br> <span class="text-xs mt-1 block">${destTextDisplay}</span>`;
+            
+            // Set Booking Links
+            const cityLinks = links[city] || links['โตเกียว'];
+            document.getElementById('res-flight-link').href = cityLinks.flight;
+            document.getElementById('res-hotel-link').href = cityLinks.hotel;
+
+            // Set Prompt Text
+            let promptText = `ช่วยวางแผนทริปญี่ปุ่นอย่างละเอียดที่เมือง ${city} เป็นเวลา ${days} วัน ในช่วงเดือน ${month} โดยมีงบประมาณระดับ ${budget} และสไตล์การเที่ยวแบบ ${style} `;
+            if(destinations) {
+                promptText += `\n\nโดยต้องรวมสถานที่เหล่านี้ไว้ในแผนให้เหมาะสมด้วย: ${destinations} `;
+            }
+            promptText += `\n\nกรุณาระบุชื่อสถานที่ที่น่าสนใจรายวัน การเดินทาง และเทคนิคพิเศษสำหรับมือใหม่ในเมืองนี้`;
+            
+            document.getElementById('generated-prompt').value = promptText;
+        }
+
+        function copyPrompt() {
+            const promptTextarea = document.getElementById('generated-prompt');
+            promptTextarea.select();
+            promptTextarea.setSelectionRange(0, 99999); 
+            
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(promptTextarea.value).then(showCopySuccess).catch(err => {
+                    document.execCommand('copy');
+                    showCopySuccess();
+                });
+            } else {
+                document.execCommand('copy');
+                showCopySuccess();
+            }
+        }
+
+        function showCopySuccess() {
+            const status = document.getElementById('copy-status');
+            status.classList.remove('hidden');
+            setTimeout(() => {
+                status.classList.add('hidden');
+            }, 3000);
+        }
+
+        function openAI(aiName) {
+            copyPrompt();
+            
+            const promptText = document.getElementById('generated-prompt').value;
+            const encodedPrompt = encodeURIComponent(promptText);
+            let url = '';
+            let requiresPaste = false;
+            
+            if (aiName === 'chatgpt') {
+                url = 'https://chatgpt.com/?q=' + encodedPrompt;
+            } else if (aiName === 'gemini') {
+                url = 'https://www.google.com/search?udm=50&q=' + encodedPrompt;
+            } else if (aiName === 'claude') {
+                url = 'https://claude.ai/new?q=' + encodedPrompt;
+            } 
+            
+            window.open(url, '_blank');
+
+            if (requiresPaste) {
+                setTimeout(() => {
+                    alert(`เนื่องจาก ${aiName.toUpperCase()} ไม่รองรับการส่งข้อความอัตโนมัติผ่านลิงก์\n\nระบบได้ทำการ "คัดลอก" Prompt ให้คุณเรียบร้อยแล้ว!\nเมื่อหน้าต่างใหม่เปิดขึ้น กรุณากด "วาง" (Ctrl+V หรือ Cmd+V) ในช่องแชทได้เลยครับ`);
+                }, 500);
+            }
+        }
+
+        function resetPlanner() {
+            plannerData.city = ''; plannerData.destinations = ''; plannerData.days = ''; plannerData.month = ''; plannerData.budget = ''; plannerData.style = '';
+            selectedStyles = [];
+            selectedDestinations = [];
+            
+            document.querySelectorAll('.style-btn').forEach(btn => {
+                btn.classList.remove('border-red-500', 'bg-red-50');
+                btn.classList.add('border-gray-100');
+            });
+            document.getElementById('custom-dest-input').value = '';
+
+            showStep(1);
+            document.getElementById('planner').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        window.onload = function() {
+            renderGuides();
+            document.getElementById('progress').style.width = `${(1 / 7) * 100}%`;
+        };
+    </script>
+</body>
+</html>
